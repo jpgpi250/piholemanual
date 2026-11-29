@@ -1,6 +1,6 @@
 [Adblock Plus]
 ! (o)DoH Adblock Plus file
-! Last updated: 2026-11-27 04:02:49 (UTC)
+! Last updated: 2026-11-28 03:40:26 (UTC)
 !
 ! Report issues at https://github.com/jpgpi250/piholemanual/issues
 !
@@ -1352,7 +1352,6 @@
 ||dns.hahnjo.de^
 ||dns.haka.se^
 ||dns.hakim.one^
-||dns.hakutakucn.com^
 ||dns.hanahira.dev^
 ||dns.hanmey.de^
 ||dns.hannielzhang.com^
@@ -1940,7 +1939,6 @@
 ||dns.vps.pw^
 ||dns.w3ctag.org^
 ||dns.wael.name^
-||dns.wahr.top^
 ||dns.wakgood.net^
 ||dns.walker.id^
 ||dns.walshnet.co.uk^
@@ -3045,9 +3043,13 @@
 ||m-cm.circumitor.de^
 ||m-rm.circumitor.de^
 ||m.nop.mobi^
+||mabuktogel.builders^
 ||mabuktogel.business^
 ||mabuktogel.cards^
+||mabuktogel.creditcard^
 ||mabuktogel.enterprises^
+||mabuktogel.immobilien^
+||mabuktogel.limited^
 ||mabuktogel.ltd^
 ||mabuktogel.marketing^
 ||mabuktogel.properties^
@@ -3960,6 +3962,7 @@
 ||usxui.13142233.xyz^
 ||uw-dns.rubyfish.cn^
 ||v.dnscrypt.uk^
+||v.qdev.cc^
 ||v.recipes^
 ||v.yuhui.eu.org^
 ||v0dka.ru^
