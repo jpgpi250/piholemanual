@@ -1,6 +1,6 @@
 [Adblock Plus]
 ! (o)DoH Adblock Plus file
-! Last updated: 2026-11-28 03:40:26 (UTC)
+! Last updated: 2026-11-29 03:41:57 (UTC)
 !
 ! Report issues at https://github.com/jpgpi250/piholemanual/issues
 !
@@ -3047,6 +3047,7 @@
 ||mabuktogel.business^
 ||mabuktogel.cards^
 ||mabuktogel.creditcard^
+||mabuktogel.degree^
 ||mabuktogel.enterprises^
 ||mabuktogel.immobilien^
 ||mabuktogel.limited^
