@@ -1,6 +1,6 @@
 [Adblock Plus]
 ! (o)DoH Adblock Plus file
-! Last updated: 2026-11-29 03:41:57 (UTC)
+! Last updated: 2026-11-30 04:09:36 (UTC)
 !
 ! Report issues at https://github.com/jpgpi250/piholemanual/issues
 !
@@ -52,6 +52,7 @@
 ||2wired.hopto.org^
 ||3.11i.eu^
 ||3.local-dns.noridev.moe^
+||315201.xyz^
 ||388024.vm.spacecore.network^
 ||3dns.eu^
 ||3jjxxl.tech^
@@ -86,7 +87,6 @@
 ||abn01.dnscry.pt^
 ||abpvn.org^
 ||abrakadabra.pro^
-||access.traders-friend.com^
 ||acomit.lk^
 ||ad-blocking.eu.org^
 ||ad.800801.xyz^
@@ -322,10 +322,10 @@
 ||adguard.ohmhv57.org^
 ||adguard.onlyfriends.info^
 ||adguard.ota.moe^
-||adguard.pancybertronics.com^
 ||adguard.pangerl.it^
 ||adguard.peterge.de^
 ||adguard.pggns.de^
+||adguard.phil74.fr^
 ||adguard.piekacz.pl^
 ||adguard.pmoebi.xyz^
 ||adguard.poster.place^
@@ -383,6 +383,7 @@
 ||adguard.where.tf^
 ||adguard.wifri.space^
 ||adguard.willhotard.com^
+||adguard.workx.dev^
 ||adguard.x88x.xyz^
 ||adguard.xandersalarie.com^
 ||adguard.yare.hk^
@@ -391,6 +392,7 @@
 ||adguard.youler.com^
 ||adguard.yuki2th.xyz^
 ||adguard.zachitect.com^
+||adguard.zesi.org^
 ||adguard01.apexhost.net^
 ||adguard01.colocity.host^
 ||adguard01.dns.infrapod.nl^
@@ -446,7 +448,6 @@
 ||adl.adfilter.net^
 ||adl01.dnscry.pt^
 ||admin-dns.unpak.ac.id^
-||admin.homedns.uk^
 ||admir21.ru^
 ||adns.3am.la^
 ||adns.onlinetools.rocks^
@@ -524,7 +525,6 @@
 ||ahoj.email^
 ||ai-dns-235.ru^
 ||ai.in3377.top^
-||aicx99.shop^
 ||aihe.app^
 ||airmaxcloud.ml^
 ||aitkcrev.minhduc.pw^
@@ -532,7 +532,9 @@
 ||akari.anime.com.my^
 ||akhilkalwakurthy.dyndns.org^
 ||akl01.dnscry.pt^
+||aks-doh.duckdns.org^
 ||akylah.zapto.org^
+||aldai.link^
 ||alex-dns-87.duckdns.org^
 ||alidns.51top.info^
 ||alidns.cb1999.top^
@@ -566,6 +568,7 @@
 ||an.loliconapp.top^
 ||an81.ddns.net^
 ||an81dns.ru^
+||ananas-ns2.duckdns.org^
 ||ancv.sytes.net^
 ||andrewnw.xyz^
 ||andryk111.duckdns.org^
@@ -578,6 +581,7 @@
 ||anon.dns.digitale-gesellschaft.ch^
 ||ant.dns.qwer.pw^
 ||antivirus.bebasid.com^
+||antrekot.name^
 ||any.test.privatenode.ru^
 ||anycast.censurfridns.dk^
 ||anycast.censurfridns.nu^
@@ -746,6 +750,7 @@
 ||cdn.refined.pro^
 ||cdzopi.duckdns.org^
 ||cfdjb.org^
+||ch.shop-wiki.com^
 ||chandr1000.net^
 ||changesmart2024.top^
 ||chaos-system.de^
@@ -812,7 +817,6 @@
 ||crm.techsphere.ru^
 ||crusnik80.co.za^
 ||crypto.sx^
-||crypto2049.store^
 ||cryptostorm.is^
 ||cryptroute.com^
 ||ctif.hagezi.org^
@@ -889,6 +893,7 @@
 ||den01.dnscry.pt^
 ||derekcastle.duckdns.org^
 ||derevnya.px.i81.ru^
+||dev.gailhermes.duckdns.org^
 ||dev.gonnadive.com^
 ||deweerd.loseyourip.com^
 ||dflexy.house.nom.br^
@@ -901,7 +906,6 @@
 ||dingdangnao.com^
 ||dirrectumrx.duckdns.org^
 ||disbish.com^
-||disinformer.mooo.com^
 ||diskstation.alexpollard.net^
 ||djtesok.ddns.net^
 ||dmhs.tovrixel.com^
@@ -916,6 +920,7 @@
 ||dns-1.wil.cloud^
 ||dns-2.wil.cloud^
 ||dns-4f92fba5f9.area2.com^
+||dns-ams.workx.dev^
 ||dns-asia.wugui.zone^
 ||dns-blr.daryllswer.net^
 ||dns-br.leonardo.tec.br^
@@ -968,6 +973,7 @@
 ||dns.233py.com^
 ||dns.233py.com.cdn.cloudflare.net^
 ||dns.240527.xyz^
+||dns.24ping.ru^
 ||dns.2poi.com^
 ||dns.2t9.de^
 ||dns.320888.xyz^
@@ -1001,7 +1007,6 @@
 ||dns.abdullahabas.de^
 ||dns.abdullahabas.online^
 ||dns.abhimankolte.com^
-||dns.abluehope.com^
 ||dns.abppro.ru^
 ||dns.acezy.top^
 ||dns.adfreedns.org^
@@ -1051,6 +1056,7 @@
 ||dns.area2.com^
 ||dns.ares-taiwan.com^
 ||dns.arkbotech.com^
+||dns.arsys.varag.es^
 ||dns.articrevised.cc^
 ||dns.artikel10.org^
 ||dns.arvilx.store^
@@ -1062,6 +1068,8 @@
 ||dns.auapi.fun^
 ||dns.audet.cloud^
 ||dns.auffray.org^
+||dns.aura-shield.app^
+||dns.avtomatika35.ru^
 ||dns.axto.me^
 ||dns.azcom.dev^
 ||dns.azfar.my^
@@ -1139,7 +1147,6 @@
 ||dns.chunghwamc.com^
 ||dns.circl.lu^
 ||dns.citrahost.com^
-||dns.citystars.cn^
 ||dns.clanless.ovh^
 ||dns.clanto.cloud^
 ||dns.cleardns.io^
@@ -1235,6 +1242,7 @@
 ||dns.dugi.io.vn^
 ||dns.dumk.in^
 ||dns.dutchwhite.nl^
+||dns.duvy.me^
 ||dns.dyn1.de^
 ||dns.dynx.pro^
 ||dns.dzkji.cn^
@@ -1316,9 +1324,7 @@
 ||dns.gamban.com^
 ||dns.garymarek.me^
 ||dns.gayanalysing.co.uk^
-||dns.gearworks.app^
 ||dns.geohide.ru^
-||dns.getnoclip.link^
 ||dns.ghost.pm^
 ||dns.gi.co.id^
 ||dns.ginovs.nl^
@@ -1333,6 +1339,7 @@
 ||dns.goldplate.org^
 ||dns.google^
 ||dns.google.com^
+||dns.gord1402.xyz^
 ||dns.goshawk22.uk^
 ||dns.graybox-dev.ru^
 ||dns.griffioen.me^
@@ -1350,6 +1357,7 @@
 ||dns.ha-dvin.pp.ua^
 ||dns.hafidzradhival.my.id^
 ||dns.hahnjo.de^
+||dns.haihost.net^
 ||dns.haka.se^
 ||dns.hakim.one^
 ||dns.hanahira.dev^
@@ -1401,6 +1409,7 @@
 ||dns.indybanipal.com^
 ||dns.inforlogia.com^
 ||dns.infosec.xyz^
+||dns.int0x80.xyz^
 ||dns.internal.espresso-tasse.de^
 ||dns.internal.hosmatic.com^
 ||dns.intromail.ru^
@@ -1431,6 +1440,7 @@
 ||dns.jerry-lee.uk^
 ||dns.jerrylee.uk^
 ||dns.jerryw.cn^
+||dns.jeserga.es^
 ||dns.jhangy.us^
 ||dns.jichi.io^
 ||dns.jimirobaer.be^
@@ -1502,6 +1512,7 @@
 ||dns.larsdebruin.net^
 ||dns.lauraeguido.com^
 ||dns.lavir.com^
+||dns.lcsystems.com.br^
 ||dns.lepilleur.com^
 ||dns.lermer.nl^
 ||dns.lethanh.mom^
@@ -1533,7 +1544,6 @@
 ||dns.maciozo.com^
 ||dns.mafyuh.io^
 ||dns.mahiro.online^
-||dns.mailcastle.in^
 ||dns.maitrekuc.fr^
 ||dns.malanser.ru^
 ||dns.malhuda.com^
@@ -1547,7 +1557,6 @@
 ||dns.marschi.de^
 ||dns.mateo.ovh^
 ||dns.mathewakhil.online^
-||dns.matthias-prost.com^
 ||dns.maybe.icu^
 ||dns.mayr.ws^
 ||dns.mayx.eu.org^
@@ -1635,10 +1644,10 @@
 ||dns.nieto.app^
 ||dns.niffelen.com^
 ||dns.ningkelle.id^
-||dns.ninhs.org^
 ||dns.nixnet.xyz^
 ||dns.njal.la^
 ||dns.nodoa.me^
+||dns.noidea.xin^
 ||dns.nominal.network^
 ||dns.nonomi.cc^
 ||dns.nop.mobi^
@@ -1736,12 +1745,12 @@
 ||dns.rabbitdns.org^
 ||dns.radiofisik.ru^
 ||dns.rafn.is^
+||dns.rajwebhost.com^
 ||dns.ramansarda.com^
 ||dns.ramsky.my.id^
 ||dns.rawalker.co.nz^
 ||dns.rayanbab.com^
 ||dns.rbn.gr^
-||dns.readlook.tk^
 ||dns.reckoningslug.name^
 ||dns.redhosting.com.ar^
 ||dns.redroot.cc^
@@ -1769,6 +1778,7 @@
 ||dns.ronc.ru^
 ||dns.rotunneling.net^
 ||dns.rubyfish.cn^
+||dns.rusmila.top^
 ||dns.safesurfer.co.nz^
 ||dns.safko.eu^
 ||dns.sainternet.xyz^
@@ -1780,7 +1790,6 @@
 ||dns.sark.dev^
 ||dns.sauvette.de^
 ||dns.sb^
-||dns.sbstructure.ir^
 ||dns.sc2build.ru^
 ||dns.scapetical.com^
 ||dns.scarx.net^
@@ -1963,9 +1972,9 @@
 ||dns.wincservices.com^
 ||dns.wns.watch^
 ||dns.woodyli.dev^
+||dns.workx.dev^
 ||dns.wryhf.com^
 ||dns.wugui.zone^
-||dns.x8net.ru^
 ||dns.xcapenet.ru^
 ||dns.xdefense.in^
 ||dns.xhost.tw^
@@ -1986,6 +1995,7 @@
 ||dns.y2f.xyz^
 ||dns.yameenassotally.com^
 ||dns.yandex.ru^
+||dns.yassinserv.qzz.io^
 ||dns.yatima.tv^
 ||dns.ycode.top^
 ||dns.yingroad.top^
@@ -2030,6 +2040,7 @@
 ||dns1.in-berlin.de^
 ||dns1.irumatech.com^
 ||dns1.it-sbs.ru^
+||dns1.jeserga.es^
 ||dns1.kla44.de^
 ||dns1.klcd.eu^
 ||dns1.kostydenis.me^
@@ -2071,7 +2082,6 @@
 ||dns2.fawz.de^
 ||dns2.feear.se^
 ||dns2.gms.net.id^
-||dns2.gregoret.com.ar^
 ||dns2.guidocioni.it^
 ||dns2.gw-host.ru^
 ||dns2.h0schi.cloud^
@@ -2099,6 +2109,7 @@
 ||dns2.st4rs.net^
 ||dns2.thylacine.co.nz^
 ||dns2.vinc.me^
+||dns2.workx.dev^
 ||dns2.ytpom.ru^
 ||dns3.von-ah.com^
 ||dns3.wistarip.com^
@@ -2114,6 +2125,7 @@
 ||dns8.org^
 ||dns9.quad9.net^
 ||dns9999.duckdns.org^
+||dnsadguard.co.uk^
 ||dnsadguard.destaafif.my.id^
 ||dnsbk.wns.watch^
 ||dnsblock.grisumedia.de^
@@ -2196,7 +2208,6 @@
 ||doh.2kil.com^
 ||doh.30x.me^
 ||doh.360.cn^
-||doh.361.best^
 ||doh.42l.fr^
 ||doh.aaaab3n.moe^
 ||doh.abmb.win^
@@ -2300,6 +2311,7 @@
 ||doh.killtw.im^
 ||doh.koduarve.ee^
 ||doh.kooman.org^
+||doh.kosein.dev^
 ||doh.la.ahadns.net^
 ||doh.lacontrevoie.fr^
 ||doh.li^
@@ -2511,7 +2523,6 @@
 ||family.adguarddns.com^
 ||family.canadianshield.cira.ca^
 ||family.cloudflare-dns.com^
-||family.dns.doubleangels.com^
 ||family.dns.dremaxx.com^
 ||family.dns.mullvad.net^
 ||family.dns.ningkelle.id^
@@ -2529,6 +2540,7 @@
 ||fargos2.dns.army^
 ||fdns1.dismail.de^
 ||fdns2.dismail.de^
+||fee4alpha.win^
 ||feellike.mooo.com^
 ||felipefalcao.me^
 ||fennec.blackyfox.net^
@@ -2545,13 +2557,11 @@
 ||filya.hr.i81.ru^
 ||filya.vd.i81.ru^
 ||filya.vpn.i81.ru^
-||fimoshinckaya-federation.site^
 ||fin.msudom.com^
 ||fin1.avalika.pro^
 ||findmethedns.info^
 ||firefox.dns.nextdns.io^
 ||flat.loisy.it^
-||flyloadguard.dynu.net^
 ||fnt01.dnscry.pt^
 ||focus.nop.mobi^
 ||forzalaquila.servebeer.com^
@@ -2589,6 +2599,7 @@
 ||fvpn.jarvishome.ru^
 ||fwgw.orangepipc.mywire.org^
 ||gaia.plonknet.com^
+||gailhermes.duckdns.org^
 ||galileo.math.unipd.it^
 ||gamdns.duckdns.org^
 ||gammesfeld.eu^
@@ -2609,7 +2620,6 @@
 ||genielee.duckdns.org^
 ||geniimisli.duckdns.org^
 ||genscorp.es^
-||geshido.vpn.geshido.ru^
 ||getdnsapi.net^
 ||gigatapbot.top^
 ||ginnungagap.rabenhain.net^
@@ -2631,7 +2641,6 @@
 ||gr.skrsteam.info^
 ||graf.mywire.org^
 ||grandmaster.sytes.net^
-||graveofhope.ru^
 ||greatideasforlife.lol^
 ||green2.jnraptor.net^
 ||green3.jnraptor.net^
@@ -2650,7 +2659,6 @@
 ||guard.keiper.net^
 ||guard.lumusimc.co.uk^
 ||guard.miracloud.fr^
-||guard.pp.ua^
 ||guard.sntrk.ru^
 ||guard.telesterion.de^
 ||guard.thefather.cloud^
@@ -2678,6 +2686,7 @@
 ||hashemis1.duckdns.org^
 ||hdns.ksyun.com^
 ||hdnsvn.duckdns.org^
+||headsdns.yurigamma.org^
 ||heavenorhell.ru^
 ||hebe.freedynamicdns.org^
 ||hel01.dnscry.pt^
@@ -2726,7 +2735,6 @@
 ||home-server.store^
 ||home.azagra.dev^
 ||home.basthorst.eu^
-||home.bruckmoser.it^
 ||home.dlinkddns.com^
 ||home.dns.myhomezoo.com^
 ||home.fc.idv.tw^
@@ -2754,15 +2762,16 @@
 ||homenet.telecomitalia.it^
 ||homita.id.vn^
 ||honor.cyvexadns.online^
+||hope.wozcom.ru^
 ||horus-team.com^
 ||host.jerry-lee.uk^
 ||host8.248.cloudhost.in.th^
 ||host94.rheingold.com.ua^
 ||hr.i81.ru^
 ||hrsm12181.duckdns.org^
+||hs.aldea.do^
 ||hshh.org^
 ||hsu.plus^
-||hsulun2000.synology.me^
 ||http-dns.imoim.net^
 ||httpdns-api.aliyuncs.com^
 ||httpdns-browser.platform.dbankcloud.cn^
@@ -2908,7 +2917,6 @@
 ||jp2.ooroot.com^
 ||jpdns.cola16.app^
 ||jpdns.hker.me^
-||jpser.ra3.us^
 ||juicysalmon.ru^
 ||jujuba.cafuringa.org^
 ||jurre-home.duckdns.org^
@@ -2937,6 +2945,7 @@
 ||kennethhuang.com^
 ||kevinss-us-1.kevinss886.de5.net^
 ||khandeliants-vps.duckdns.org^
+||khimki.cloudns.be^
 ||khome.site^
 ||kids.5ososea.com^
 ||kids.dns0.eu^
@@ -2986,6 +2995,7 @@
 ||kz-pav-w-p-1.nashkan.net^
 ||la-doh.stuptech.com^
 ||lamdtl.giize.com^
+||lanshiqiang.duckdns.org^
 ||lanyard.drahonn.pro^
 ||laptop001.greppie.nl^
 ||laptopdns.dr3ff1c13nt.com^
@@ -3085,6 +3095,7 @@
 ||maxfong.cc^
 ||maximroot.duckdns.org^
 ||maxlichuan.top^
+||mccants.link^
 ||mci01.dnscry.pt^
 ||mcore.us.to^
 ||mcttechs.com^
@@ -3103,7 +3114,6 @@
 ||mickedi.isgood.host^
 ||micro.alloxr.info^
 ||midgard.asguardian.de^
-||midns.clicinternet.com^
 ||mijoregner.de^
 ||mikatos.de^
 ||mikewaddick.com^
@@ -3154,6 +3164,7 @@
 ||mynikdns.duckdns.org^
 ||mypihole.hopto.org^
 ||myplanet22.duckdns.org^
+||myprivityddns.softether.net^
 ||myprivityvpn.softether.net^
 ||myrdlo.ignorelist.com^
 ||mysolod.xyz^
@@ -3167,7 +3178,6 @@
 ||n.nop.mobi^
 ||n0.eu^
 ||n5.lsasss.com^
-||naganohara-yoimiya.momokko.moe^
 ||najiakeji.top^
 ||namdn.duckdns.org^
 ||name.nop.mobi^
@@ -3208,6 +3218,7 @@
 ||nicktruehome.ddns.net^
 ||nicsezcheckfbi.gov^
 ||nidns.tehnopron.org^
+||nikita-dns.duckdns.org^
 ||nilfheim.asguardian.de^
 ||ningyan.top^
 ||ninny.duckdns.org^
@@ -3373,6 +3384,7 @@
 ||paskam.xyz^
 ||passwordsafe.0815cloud.de^
 ||pates.services.sfr.fr.casepp.sfr.fr^
+||path.sg24.info^
 ||path1.28bafa6d.top^
 ||patrique.duckdns.org^
 ||paulo.nom.za^
@@ -3380,7 +3392,6 @@
 ||paydns.weixin.qq.com^
 ||pcbrdh8v6m.digitallink.be^
 ||pccoach.ddns.net^
-||pcgo.fun^
 ||pcornet.freeboxos.fr^
 ||pdns.elecura.net^
 ||pdns.faelix.net^
@@ -3424,6 +3435,7 @@
 ||pips.kpsn.org^
 ||pitchforkwaydns.duckdns.org^
 ||pl-waw-w-p-2.nashkan.net^
+||playjp2.texaslaptoprepair.com^
 ||plex.skin57.de^
 ||plichaa12.ddns.net^
 ||pluton.plan9-dns.com^
@@ -3438,9 +3450,11 @@
 ||pooblet.co.za^
 ||pope.cnblw.me^
 ||positif4.cross.net.id^
+||potapov.host^
 ||pqh.ddns.net^
 ||prdot.cldsrv.es^
 ||premiumtier-network.instadart.net^
+||prg.miskos.eu^
 ||prg01.dnscry.pt^
 ||privacy.plumedns.com^
 ||privacydns.go6lab.si^
@@ -3589,6 +3603,7 @@
 ||router.sapib.ca^
 ||roycom.win^
 ||rpz-public-resolver1.rrdns.pch.net^
+||rsanchez88.duckdns.org^
 ||rslv.nop.mobi^
 ||ru-mow.doh.sb^
 ||ru.i-puppy.ru^
@@ -3668,6 +3683,7 @@
 ||server01.vboekel.nl^
 ||service.broe.ru^
 ||servis4u.top^
+||setayou.home.kg^
 ||sg-119.cattery.work^
 ||sg-dns1.bancuh.com^
 ||sg-dns2.bancuh.com^
@@ -3690,7 +3706,6 @@
 ||sh.telex.app^
 ||shadowart.online^
 ||shakdns.cc^
-||shalenkov.cc^
 ||shalenkov.dev^
 ||shanghainese.uk^
 ||shield.afixer.app^
@@ -3791,7 +3806,6 @@
 ||sync.rokian.net^
 ||sysdev4.duckdns.org^
 ||szyrzyk.pl^
-||t.dingdangnao.com^
 ||t.yuhui.eu.org^
 ||t2c.240130034.xyz^
 ||tablet-anton.dns.internal.espresso-tasse.de^
@@ -3856,7 +3870,6 @@
 ||tpe01.dnscry.pt^
 ||tr-ist-w-p-2.nashkan.net^
 ||tr.league1.xyz^
-||tr.skrsteam.pro^
 ||tran.net.vn^
 ||travis90x.ddns.net^
 ||trf01.dnscry.pt^
@@ -3869,7 +3882,6 @@
 ||truta.org^
 ||trytackle.ddns.net^
 ||ts.drahonn.pro^
-||ts653d.duckdns.org^
 ||tsm01.dnscry.pt^
 ||tsr01.dnscry.pt^
 ||ttag.dns.nomu.pw^
@@ -4010,7 +4022,7 @@
 ||vm.mytm.cc^
 ||vm1.arashi.solutions^
 ||vm2.arashi.solutions^
-||vm596152.eurodir.ru^
+||vmrack.lexiaoyao.party^
 ||vn.dns.abpvn.com^
 ||vno01.dnscry.pt^
 ||void.mcfly.lol^
@@ -4078,7 +4090,6 @@
 ||wg-ag.isgood.host^
 ||wg.ciepiela.org^
 ||wg.pastorov.ru^
-||wg.req1.fr^
 ||wg.thienhv.com^
 ||whatcaniplay.com^
 ||wifrousl.spdns.de^
@@ -4145,7 +4156,6 @@
 ||www.muxyuji.ru^
 ||www.nop.mobi^
 ||www.oowo.de^
-||www.pdnssrvagh.online^
 ||www.pingbi.xyz^
 ||www.qingmo.vip^
 ||www.rajs.life^
@@ -4187,6 +4197,7 @@
 ||xins.live^
 ||xjpdns.354688.xyz^
 ||xkariak.asuscomm.com^
+||xkit.eu.org^
 ||xlmhzs.com^
 ||xm.ln7371.top^
 ||xn--80aeak3akfgk.xn--p1acf^
@@ -4217,6 +4228,7 @@
 ||yovbak.com^
 ||ys4.de^
 ||ytta.localhostaddr.biz.id^
+||yuhui.eu.org^
 ||yukito.duanzx.top^
 ||yul01.dnscry.pt^
 ||yundun.icu^
@@ -4242,6 +4254,7 @@
 ||zetland.rm-ni.uk^
 ||zeusvps.cloudns.nz^
 ||zhang.wenru.xyz^
+||zhazhadao.xyz^
 ||zhengkaiyun.top^
 ||zhk.13142233.xyz^
 ||zougloub.eu^
