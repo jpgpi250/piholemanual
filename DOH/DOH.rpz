@@ -1,9 +1,9 @@
 $TTL 30
-@ SOA jpgpi250.github.io. hostmaster.jpgpi250.github.io. 2611300339 86400 1800 604800 30
+@ SOA jpgpi250.github.io. hostmaster.jpgpi250.github.io. 2612010323 86400 1800 604800 30
  NS localhost.
 ;
 ; (o)DoH Response Policy Zones (RPZ)
-; Last updated: 2026-11-30 03:39:13 (UTC)
+; Last updated: 2026-12-01 03:23:53 (UTC)
 ;
 ; See https://jpgpi250.github.io/piholemanual/doc/Unbound%20response%20policy%20zones.pdf
 ; Report issues at https://github.com/jpgpi250/piholemanual/issues
@@ -853,6 +853,7 @@ dns.flightspace.net CNAME .
 dns.scapetical.com CNAME .
 eth.link CNAME .
 dns.faze.dev CNAME .
+dns.vip-kingstore.xyz CNAME .
 ikarosalpha.xyz CNAME .
 dns.dns-53.us CNAME .
 doh.kidzonet.io CNAME .
@@ -944,15 +945,24 @@ securedns.vendorvista.xyz CNAME .
 catchen121299.top CNAME .
 dns.daarrk.tech CNAME .
 johneldenring.lol CNAME .
+kx-97795-tr.xyz CNAME .
 las-vegas.privacy-dns.pw CNAME .
+lesuo.top CNAME .
 luxembourg.privacy-dns.pw CNAME .
 maqgie.xyz CNAME .
 romania.privacy-dns.pw CNAME .
 switzerland.privacy-dns.pw CNAME .
 tujenasnaszato.xyz CNAME .
 united-arab-emirates.privacy-dns.pw CNAME .
+adguard.ajinga.net CNAME .
+adguard.londonwebnerd.cloud CNAME .
 atris.cyou CNAME .
+cynntex.fun CNAME .
 deep-henchman-excuse.cfd CNAME .
+dns.cybertonic.tech CNAME .
+do-39574-tr.xyz CNAME .
+myatris.sbs CNAME .
+xholgm.top CNAME .
 adg.yybyy.wiki CNAME .
 ads.hunga1k47.com CNAME .
 ag.brianlee.fun CNAME .
@@ -3372,7 +3382,6 @@ reniac.su CNAME .
 twoncorgi.su CNAME .
 ztv.su CNAME .
 ib.systems CNAME .
-dns.cybertonic.tech CNAME .
 dns.moraes.tech CNAME .
 dns.parsly.tech CNAME .
 dns.romain.tech CNAME .
@@ -3687,7 +3696,6 @@ dns.abhimankolte.com CNAME .
 vn.dns.abpvn.com CNAME .
 dns-lb.unpak.ac.id CNAME .
 dns2.afastserver.com CNAME .
-adguard.ajinga.net CNAME .
 rdjdns.ajraspi.xyz CNAME .
 diskstation.alexpollard.net CNAME .
 httpdns.alicdn.com CNAME .
@@ -3877,7 +3885,6 @@ dns.lihj.me CNAME .
 dns.lilith.cloud CNAME .
 adgaurd.lingmont.net CNAME .
 dns.linkr.ninja CNAME .
-adguard.londonwebnerd.cloud CNAME .
 doh.dns1.lonet.org CNAME .
 doh.lujiacai.top CNAME .
 dns.lululu.dev CNAME .
@@ -3958,7 +3965,6 @@ adguard.sixxi.de CNAME .
 dns.sky-plex.com CNAME .
 singy.smartq.dev CNAME .
 adguard.strafer.dk CNAME .
-dns.streamsmoke.com CNAME .
 dns.suhaila.dev CNAME .
 grandmaster.sytes.net CNAME .
 dns.t-ipnet.de CNAME .
@@ -3973,14 +3979,12 @@ guard.thefather.cloud CNAME .
 dns.thegoodsource.net CNAME .
 dns.thiz.top CNAME .
 sdkconfig.tlivedns.com CNAME .
-adguard.tmdproject.nl CNAME .
 dns.truong.fi CNAME .
 nitter.ujwie.co CNAME .
 adguard.vape.ong CNAME .
 adguard.vegann.space CNAME .
 kids.vietdns.vn CNAME .
 dns2.vinc.me CNAME .
-dns.vip-kingstore.xyz CNAME .
 ad.visbran.fr CNAME .
 httpdns.volcengineapi.com CNAME .
 dooh.waterfox.net CNAME .
@@ -4028,12 +4032,10 @@ c-dns.com CNAME .
 chlaebi.info CNAME .
 closetruth.date CNAME .
 cloudflareresolve.com CNAME .
-cynntex.fun CNAME .
 daverotaquio.net CNAME .
 dehb.ru CNAME .
 digitallink.be CNAME .
 dnspod.com CNAME .
-do-39574-tr.xyz CNAME .
 domain.name CNAME .
 egorovna.su CNAME .
 emmmmm.me CNAME .
@@ -4054,14 +4056,11 @@ khome.site CNAME .
 komo4ek.ru CNAME .
 kondrcloud.ru CNAME .
 kstdownload.com CNAME .
-kx-97795-tr.xyz CNAME .
-lesuo.top CNAME .
 lukscasino-479-tr.xyz CNAME .
 lukscasino-929-tr.xyz CNAME .
 mendozasdelivery.com CNAME .
 minilla.store CNAME .
 msr177.com CNAME .
-myatris.sbs CNAME .
 mydevpn.eu CNAME .
 mysolod.xyz CNAME .
 myv2ray.cn CNAME .
@@ -4090,7 +4089,6 @@ uncensoreddns.org CNAME .
 wankey.top CNAME .
 wiqi.top CNAME .
 xbox-dns.ru CNAME .
-xholgm.top CNAME .
 xiaoxinhui.cn CNAME .
 xins.live CNAME .
 xn--80aeak3akfgk.xn--p1acf CNAME .
@@ -4268,5 +4266,4 @@ dns.noidea.xin CNAME .
 dns.gord1402.xyz CNAME .
 dns.int0x80.xyz CNAME .
 zhazhadao.xyz CNAME .
-dnsadguard.co.uk CNAME .
 yuhui.eu.org CNAME .
