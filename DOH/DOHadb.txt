@@ -1,6 +1,6 @@
 [Adblock Plus]
 ! (o)DoH Adblock Plus file
-! Last updated: 2026-11-30 04:09:36 (UTC)
+! Last updated: 2026-12-01 03:53:50 (UTC)
 !
 ! Report issues at https://github.com/jpgpi250/piholemanual/issues
 !
@@ -368,7 +368,6 @@
 ||adguard.tiags.fr^
 ||adguard.timoz.fr^
 ||adguard.titov.es^
-||adguard.tmdproject.nl^
 ||adguard.treexhd.me^
 ||adguard.trevorpease.me^
 ||adguard.tver-tech.ru^
@@ -1849,7 +1848,6 @@
 ||dns.stirringphoto.com^
 ||dns.stormycloud.org^
 ||dns.strassmair.org^
-||dns.streamsmoke.com^
 ||dns.streamvine.app^
 ||dns.struchkov.dev^
 ||dns.stud.cloud^
@@ -2125,7 +2123,6 @@
 ||dns8.org^
 ||dns9.quad9.net^
 ||dns9999.duckdns.org^
-||dnsadguard.co.uk^
 ||dnsadguard.destaafif.my.id^
 ||dnsbk.wns.watch^
 ||dnsblock.grisumedia.de^
