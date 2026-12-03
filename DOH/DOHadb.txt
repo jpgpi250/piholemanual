@@ -1,6 +1,6 @@
 [Adblock Plus]
 ! (o)DoH Adblock Plus file
-! Last updated: 2026-12-01 03:53:50 (UTC)
+! Last updated: 2026-12-02 03:45:44 (UTC)
 !
 ! Report issues at https://github.com/jpgpi250/piholemanual/issues
 !
@@ -3587,7 +3587,6 @@
 ||rockstars.netphoenix.ru^
 ||rockwell.website^
 ||roelgianotten.ddnsfree.com^
-||roma.vpn.geshido.ru^
 ||romania.privacy-dns.pw^
 ||rome.digitallink.be^
 ||ronaldvkrueger.ddns.net^
@@ -4197,7 +4196,6 @@
 ||xkit.eu.org^
 ||xlmhzs.com^
 ||xm.ln7371.top^
-||xn--80aeak3akfgk.xn--p1acf^
 ||xn--80aecoigf4aatn.xn--p1ai^
 ||xn--durhre-yxa.de^
 ||xpen.ns01.info^
