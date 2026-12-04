@@ -1,6 +1,6 @@
 [Adblock Plus]
 ! (o)DoH Adblock Plus file
-! Last updated: 2026-12-02 03:45:44 (UTC)
+! Last updated: 2026-12-03 04:19:06 (UTC)
 !
 ! Report issues at https://github.com/jpgpi250/piholemanual/issues
 !
@@ -45,6 +45,7 @@
 ||2.dnscrypt-cert.shield-2.dnsbycomodo.com^
 ||20010114.xyz^
 ||2024.laijy.top^
+||2178164b.vpn.obed.eu.cc^
 ||220913.xyz^
 ||23.106.141.137.16clouds.com^
 ||233py.com^
@@ -61,12 +62,15 @@
 ||51576162.ru^
 ||5g.o0o.re^
 ||6301s.dangkiem.com^
+||652476.xyz^
 ||7164.ddns.net^
 ||78e281a9.ru^
 ||81.brudnowski.eu^
 ||81xyz.brudnowski.eu^
 ||8888.google^
+||8e4668e9.vpn.obed.eu.cc^
 ||9132706292.cloudns.be^
+||951890422.xyz^
 ||959818.xyz^
 ||966956.xyz^
 ||9827015.xyz^
@@ -148,10 +152,13 @@
 ||adfreemb.duckdns.org^
 ||adg-home.duckdns.org^
 ||adg-nl.h4nt3r.com^
+||adg-s2.delton.site^
+||adg-s3.delton.site^
 ||adg.041312.xyz^
 ||adg.3k.work^
 ||adg.acrobyte.org^
 ||adg.datamatter.co.za^
+||adg.delton.site^
 ||adg.dz.ax^
 ||adg.fiyaajans.com^
 ||adg.g3.monster^
@@ -169,6 +176,7 @@
 ||adg.rueiliu.space^
 ||adg.spacework.com.mx^
 ||adg.tshost.no^
+||adg.twilightparadox.com^
 ||adg.yybyy.wiki^
 ||adg5yvi.ngatngay.net^
 ||adgaurd.kazhdom.ir^
@@ -330,6 +338,7 @@
 ||adguard.pmoebi.xyz^
 ||adguard.poster.place^
 ||adguard.ppfeufer.de^
+||adguard.ppppparas.top^
 ||adguard.pushedv.de^
 ||adguard.quydang.name.vn^
 ||adguard.rabmoor.cz^
@@ -360,6 +369,7 @@
 ||adguard.strafer.dk^
 ||adguard.streamlas.fr^
 ||adguard.superstefan.win^
+||adguard.swagatosikdar.in^
 ||adguard.tammi.cc^
 ||adguard.taufner.net^
 ||adguard.tcpu.io^
@@ -483,6 +493,7 @@
 ||ag.ssrahul96.xyz^
 ||ag.stepnew.ru^
 ||ag.wntrmute.net^
+||ag.xuispx.xyz^
 ||agathe.tobkar.net^
 ||agent.frankutils.xyz^
 ||agh-bitk.russel053.com^
@@ -701,6 +712,7 @@
 ||bluemood.me^
 ||bne01.dnscry.pt^
 ||bobr.netphoenix.ru^
+||bobrikdobrik.duckdns.org^
 ||bobstrecansky.com^
 ||bom01.dnscry.pt^
 ||bom02.dnscry.pt^
@@ -741,12 +753,15 @@
 ||cats.envell.space^
 ||cattery.noddos.top^
 ||cattery2.noddos.top^
+||cc.075555.xyz^
 ||cc2.v8er.net^
 ||ccadguard.dynu.net^
 ||ccdns.services^
 ||ccyykk.top^
 ||cdn.0ms.dev^
 ||cdn.refined.pro^
+||cdn.zovcor.com^
+||cdn31.myfnet.com^
 ||cdzopi.duckdns.org^
 ||cfdjb.org^
 ||ch.shop-wiki.com^
@@ -804,6 +819,7 @@
 ||comss.one^
 ||comss.ru^
 ||connect-with.click^
+||connectdns.hardon.cc^
 ||contacts.dehb.ru^
 ||corancy.ddnsfree.com^
 ||cossxiu.ga^
@@ -826,6 +842,7 @@
 ||cvt01.dnscry.pt^
 ||cyliu.idv.tw^
 ||cynntex.fun^
+||d-personal.ddns.net^
 ||d.adguard-dns.com^
 ||d.apemlegit.my.id^
 ||d.gametechnet.com^
@@ -833,6 +850,7 @@
 ||d.hxhd.cc^
 ||d.kekew.info^
 ||d.kekew.racing^
+||d.kisnet.id^
 ||d.luwei.date^
 ||d.nonf1.com^
 ||d.onlyjsmylord.org^
@@ -847,6 +865,7 @@
 ||dac01.dnscry.pt^
 ||daemonhunt.no-ip.org^
 ||dandelionsprout.asuscomm.com^
+||danidesign.myasustor.com^
 ||darkness.is.my.waifu.cz^
 ||dart.kpsn.org^
 ||darya.persiannit.net^
@@ -906,10 +925,12 @@
 ||dirrectumrx.duckdns.org^
 ||disbish.com^
 ||diskstation.alexpollard.net^
+||djen250.duckdns.org^
 ||djtesok.ddns.net^
 ||dmhs.tovrixel.com^
 ||dmit.wangjiaqi.store^
 ||dmithk.whzxc.com^
+||dmitusv6.13142233.xyz^
 ||dmjp.joeyl.de^
 ||dn.kyay006.cn^
 ||dn5.talesam.org^
@@ -1366,6 +1387,7 @@
 ||dns.hee.ink^
 ||dns.hellozhao.com^
 ||dns.henek.ru^
+||dns.henriquemartins.top^
 ||dns.herkhof.nl^
 ||dns.hinet.net^
 ||dns.hm8.ru^
@@ -1506,6 +1528,7 @@
 ||dns.l337.site^
 ||dns.l6.ee^
 ||dns.labar.re^
+||dns.labirint.love^
 ||dns.labnekotest.site^
 ||dns.lars-lehmann.net^
 ||dns.larsdebruin.net^
@@ -1583,7 +1606,6 @@
 ||dns.mikrotikrumahan.my.id^
 ||dns.millernetwork.uk^
 ||dns.mipauns.com^
-||dns.miyun1.com^
 ||dns.mnet-online.de^
 ||dns.mni.li^
 ||dns.mochalka.com^
@@ -1667,6 +1689,7 @@
 ||dns.octoworld.fr^
 ||dns.odinpl.com^
 ||dns.ofdoom.net^
+||dns.office.jabs-cloudarchitekt.de^
 ||dns.oliverweinhold.de^
 ||dns.oliviertv.co.za^
 ||dns.olpploiopkuyhiopsfrt.info^
@@ -1759,6 +1782,7 @@
 ||dns.reolinks.ru^
 ||dns.repinger.com^
 ||dns.repressoh.it^
+||dns.reshaemvit.ru^
 ||dns.resoft.org^
 ||dns.retakecs.com^
 ||dns.reveliq.ai^
@@ -1991,6 +2015,7 @@
 ||dns.xydustc.me^
 ||dns.xyz.ddnss.eu^
 ||dns.y2f.xyz^
+||dns.yalun.dpdns.org^
 ||dns.yameenassotally.com^
 ||dns.yandex.ru^
 ||dns.yassinserv.qzz.io^
@@ -2535,6 +2560,7 @@
 ||faradns.net^
 ||faradns2.net^
 ||fargos2.dns.army^
+||fauran-dns.duckdns.org^
 ||fdns1.dismail.de^
 ||fdns2.dismail.de^
 ||fee4alpha.win^
@@ -2592,7 +2618,6 @@
 ||funtikspb.ru^
 ||furrytech.io^
 ||futurearts.cc^
-||futuredns.eu.org^
 ||fvpn.jarvishome.ru^
 ||fwgw.orangepipc.mywire.org^
 ||gaia.plonknet.com^
@@ -2722,7 +2747,6 @@
 ||hkg02.dnscry.pt^
 ||hkg03.dnscry.pt^
 ||hkg2.edge.access.zznet.fun^
-||hkname.freecdn.one^
 ||hknat.ooguy.com^
 ||hkns.gzelvis.com^
 ||hkt.kozow.com^
@@ -2730,6 +2754,7 @@
 ||hockaday.synology.me^
 ||hole.elbschloss.xyz^
 ||home-server.store^
+||home.19981108.xyz^
 ||home.azagra.dev^
 ||home.basthorst.eu^
 ||home.dlinkddns.com^
@@ -3063,6 +3088,7 @@
 ||mabuktogel.properties^
 ||mabuktogel.solutions^
 ||mad01.dnscry.pt^
+||magalfu.ddns.net^
 ||maherhost.uk^
 ||maikel.greppie.nl^
 ||mail.andrewnw.xyz^
@@ -3225,6 +3251,7 @@
 ||nl-dro-w-f-1.nashkan.net^
 ||nl-dro-w-p-1.nashkan.net^
 ||nl-nod2.mineweb.cc^
+||nl.berov.ru^
 ||nl.dns.privex.io^
 ||nl.dns.shx.su^
 ||nl.rslvr.eu^
@@ -3432,6 +3459,7 @@
 ||pips.kpsn.org^
 ||pitchforkwaydns.duckdns.org^
 ||pl-waw-w-p-2.nashkan.net^
+||pl2.vpn.obed.eu.cc^
 ||playjp2.texaslaptoprepair.com^
 ||plex.skin57.de^
 ||plichaa12.ddns.net^
@@ -3455,6 +3483,7 @@
 ||prg01.dnscry.pt^
 ||privacy.plumedns.com^
 ||privacydns.go6lab.si^
+||private-personal.duckdns.org^
 ||private.canadianshield.cira.ca^
 ||privatebard.com^
 ||privatnas.servebeer.com^
@@ -3697,6 +3726,7 @@
 ||sg2.stelledge.com^
 ||sgd.559299366.xyz^
 ||sgn01.dnscry.pt^
+||sgp1.dns.biuwk.com^
 ||sgpcloud.duckdns.org^
 ||sgs02.just-a-web.com^
 ||sh.telex.app^
@@ -3791,6 +3821,7 @@
 ||surviil.duckdns.org^
 ||svg33.eu^
 ||sw1.cloud-test.ru^
+||swagatosikdar.in^
 ||swe.try-dns.com^
 ||sweethome.in.eu.org^
 ||switch.ch^
