@@ -1,6 +1,6 @@
 [Adblock Plus]
 ! (o)DoH Adblock Plus file
-! Last updated: 2026-12-03 04:19:06 (UTC)
+! Last updated: 2026-12-04 04:00:56 (UTC)
 !
 ! Report issues at https://github.com/jpgpi250/piholemanual/issues
 !
@@ -44,7 +44,6 @@
 ||2.dnscrypt-cert.quad9.net^
 ||2.dnscrypt-cert.shield-2.dnsbycomodo.com^
 ||20010114.xyz^
-||2024.laijy.top^
 ||2178164b.vpn.obed.eu.cc^
 ||220913.xyz^
 ||23.106.141.137.16clouds.com^
@@ -1189,6 +1188,7 @@
 ||dns.consoro.eu^
 ||dns.containerpi.com^
 ||dns.controld.com^
+||dns.conversoempire.tech^
 ||dns.cooluc.com^
 ||dns.corefusion.xyz^
 ||dns.cryptomize.com^
@@ -1721,7 +1721,6 @@
 ||dns.pccoach.nl^
 ||dns.peb-schmidt.de^
 ||dns.periactes.com^
-||dns.pernika.net^
 ||dns.pesaventofilippo.com^
 ||dns.petqa.ru^
 ||dns.pgnhatrang.com^
@@ -2315,6 +2314,7 @@
 ||doh.gcp.pathofgrace.com^
 ||doh.greenwood.eu.org^
 ||doh.gslb2.xfinity.com^
+||doh.haus^
 ||doh.hosterra.tech^
 ||doh.hshkf.com^
 ||doh.hugang8.cn^
@@ -2484,6 +2484,7 @@
 ||dus03.dnscry.pt^
 ||duyyen.tk^
 ||dvgarm.com^
+||dyne.org^
 ||e23a.mooo.com^
 ||e5v4.duckdns.org^
 ||ea-dns.rubyfish.cn^
@@ -2858,6 +2859,7 @@
 ||iij.jp^
 ||ikarosalpha.xyz^
 ||iki.at9.eu^
+||imaal.byu.edu^
 ||immich.rokian.net^
 ||in-blr.doh.sb^
 ||inadsware.ddns.net^
@@ -3064,7 +3066,6 @@
 ||luba.hr.i81.ru^
 ||luba.vd.i81.ru^
 ||luba.vpn.i81.ru^
-||lukscasino-479-tr.xyz^
 ||lukscasino-542-tr.xyz^
 ||lukscasino-929-tr.xyz^
 ||lunar-dns.de^
@@ -3129,7 +3130,6 @@
 ||megumin.is.my.waifu.cz^
 ||mel01.dnscry.pt^
 ||memos.fr37c1.ovh^
-||mendozasdelivery.com^
 ||meowless.club^
 ||metragi.synology.me^
 ||mfimail.eu^
@@ -4232,6 +4232,7 @@
 ||xpen.ns01.info^
 ||xray.krnl.eu^
 ||xthwo.duckdns.org^
+||xyz01-srv.unrulycitizen.com^
 ||xyz2.zmjflow.com^
 ||xyz3.zmjflow.com^
 ||y3suyx0cg2lewi2dmn.advaitghaisas.in^
