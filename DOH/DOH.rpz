@@ -1,9 +1,9 @@
 $TTL 30
-@ SOA jpgpi250.github.io. hostmaster.jpgpi250.github.io. 2612040330 86400 1800 604800 30
+@ SOA jpgpi250.github.io. hostmaster.jpgpi250.github.io. 2612050344 86400 1800 604800 30
  NS localhost.
 ;
 ; (o)DoH Response Policy Zones (RPZ)
-; Last updated: 2026-12-04 03:30:38 (UTC)
+; Last updated: 2026-12-05 03:44:46 (UTC)
 ;
 ; See https://jpgpi250.github.io/piholemanual/doc/Unbound%20response%20policy%20zones.pdf
 ; Report issues at https://github.com/jpgpi250/piholemanual/issues
@@ -923,6 +923,7 @@ securedns.vendorvista.xyz CNAME .
 catchen121299.top CNAME .
 dns.daarrk.tech CNAME .
 johneldenring.lol CNAME .
+kx-97795-tr.xyz CNAME .
 las-vegas.privacy-dns.pw CNAME .
 luxembourg.privacy-dns.pw CNAME .
 maqgie.xyz CNAME .
@@ -930,8 +931,7 @@ romania.privacy-dns.pw CNAME .
 switzerland.privacy-dns.pw CNAME .
 tujenasnaszato.xyz CNAME .
 united-arab-emirates.privacy-dns.pw CNAME .
-cynntex.fun CNAME .
-xholgm.top CNAME .
+hfgx.shop CNAME .
 adg.yybyy.wiki CNAME .
 ads.hunga1k47.com CNAME .
 ag.brianlee.fun CNAME .
@@ -4018,6 +4018,7 @@ chlaebi.info CNAME .
 closetruth.date CNAME .
 cloudflaredns.com CNAME .
 cloudflareresolve.com CNAME .
+cynntex.fun CNAME .
 daverotaquio.net CNAME .
 deep-henchman-excuse.cfd CNAME .
 dehb.ru CNAME .
@@ -4028,11 +4029,9 @@ domain.name CNAME .
 egorovna.su CNAME .
 emmmmm.me CNAME .
 eymg5h77lfs6zhwzmv47gkh0a4r1f1ydfprzxidk.ir CNAME .
-furrytech.io CNAME .
 gl33tch.pro CNAME .
 golegana.de CNAME .
 hanniel.tech CNAME .
-hfgx.shop CNAME .
 hsu.plus CNAME .
 httpdns.pro CNAME .
 incaseineeditoneday.com CNAME .
@@ -4044,7 +4043,6 @@ khome.site CNAME .
 komo4ek.ru CNAME .
 kondrcloud.ru CNAME .
 kstdownload.com CNAME .
-kx-97795-tr.xyz CNAME .
 lesuo.top CNAME .
 lukscasino-929-tr.xyz CNAME .
 minilla.store CNAME .
@@ -4078,6 +4076,7 @@ uncensoreddns.org CNAME .
 wankey.top CNAME .
 wiqi.top CNAME .
 xbox-dns.ru CNAME .
+xholgm.top CNAME .
 xiaoxinhui.cn CNAME .
 xins.live CNAME .
 aattwwss.duckdns.org CNAME .
@@ -4297,3 +4296,7 @@ dns.conversoempire.tech CNAME .
 doh.haus CNAME .
 dyne.org CNAME .
 xyz01-srv.unrulycitizen.com CNAME .
+dns.cooldns.one CNAME .
+us.dns.cooldns.one CNAME .
+dns.theazizi.ir CNAME .
+dns.enzonix.com CNAME .
