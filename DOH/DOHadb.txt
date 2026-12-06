@@ -1,6 +1,6 @@
 [Adblock Plus]
 ! (o)DoH Adblock Plus file
-! Last updated: 2026-12-04 04:00:56 (UTC)
+! Last updated: 2026-12-05 04:14:55 (UTC)
 !
 ! Report issues at https://github.com/jpgpi250/piholemanual/issues
 !
@@ -1189,6 +1189,7 @@
 ||dns.containerpi.com^
 ||dns.controld.com^
 ||dns.conversoempire.tech^
+||dns.cooldns.one^
 ||dns.cooluc.com^
 ||dns.corefusion.xyz^
 ||dns.cryptomize.com^
@@ -1286,6 +1287,7 @@
 ||dns.engineer.web.id^
 ||dns.envs.net^
 ||dns.enzomtp.party^
+||dns.enzonix.com^
 ||dns.epcot.fr^
 ||dns.epic.st^
 ||dns.erkin.top^
@@ -1903,6 +1905,7 @@
 ||dns.tefuir0829.cn^
 ||dns.telekom.de^
 ||dns.tesem.dog^
+||dns.theazizi.ir^
 ||dns.thebuckners.org^
 ||dns.thedayg0ne.ru^
 ||dns.thegoodsource.net^
@@ -2617,7 +2620,6 @@
 ||fullaccesstointernet.jp.eu.org^
 ||funti.cc^
 ||funtikspb.ru^
-||furrytech.io^
 ||futurearts.cc^
 ||fvpn.jarvishome.ru^
 ||fwgw.orangepipc.mywire.org^
@@ -3984,6 +3986,7 @@
 ||us-sj.foxyfy.net^
 ||us-sjc.doh.sb^
 ||us.aab.im^
+||us.dns.cooldns.one^
 ||us.doh.cloudveil.org^
 ||us.future-world.net^
 ||us.h133r.org^
