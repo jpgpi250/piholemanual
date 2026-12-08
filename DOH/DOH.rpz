@@ -1,9 +1,9 @@
 $TTL 30
-@ SOA jpgpi250.github.io. hostmaster.jpgpi250.github.io. 2612070321 86400 1800 604800 30
+@ SOA jpgpi250.github.io. hostmaster.jpgpi250.github.io. 2612080311 86400 1800 604800 30
  NS localhost.
 ;
 ; (o)DoH Response Policy Zones (RPZ)
-; Last updated: 2026-12-07 03:21:05 (UTC)
+; Last updated: 2026-12-08 03:11:44 (UTC)
 ;
 ; See https://jpgpi250.github.io/piholemanual/doc/Unbound%20response%20policy%20zones.pdf
 ; Report issues at https://github.com/jpgpi250/piholemanual/issues
@@ -756,7 +756,6 @@ blr01.dnscry.pt CNAME .
 tyo03.dnscry.pt CNAME .
 isb01.dnscry.pt CNAME .
 eyg01.dnscry.pt CNAME .
-cloudflaredns.com CNAME .
 lis02.dnscry.pt CNAME .
 bts01.dnscry.pt CNAME .
 ott01.dnscry.pt CNAME .
@@ -926,7 +925,6 @@ catchen121299.top CNAME .
 dns.daarrk.tech CNAME .
 johneldenring.lol CNAME .
 las-vegas.privacy-dns.pw CNAME .
-lesuo.top CNAME .
 luxembourg.privacy-dns.pw CNAME .
 maqgie.xyz CNAME .
 romania.privacy-dns.pw CNAME .
@@ -934,10 +932,8 @@ switzerland.privacy-dns.pw CNAME .
 tujenasnaszato.xyz CNAME .
 united-arab-emirates.privacy-dns.pw CNAME .
 adguard.londonwebnerd.cloud CNAME .
-atris.cyou CNAME .
-cynntex.fun CNAME .
-myatris.sbs CNAME .
-xholgm.top CNAME .
+deep-henchman-excuse.cfd CNAME .
+hfgx.shop CNAME .
 adg.yybyy.wiki CNAME .
 ads.hunga1k47.com CNAME .
 ag.brianlee.fun CNAME .
@@ -3737,7 +3733,6 @@ cipherdns.co.za CNAME .
 sols.co.in CNAME .
 isekai.anime.com.my CNAME .
 dns.ceai.com.tw CNAME .
-adguard.gbrossi.com.br CNAME .
 dnssp.koretech.com.br CNAME .
 allain.com.br CNAME .
 skynetinternet.com.br CNAME .
@@ -3752,7 +3747,6 @@ httpdns-platform-dbankcloud-com-drcn.wec.dbankedge.cn CNAME .
 httpdns-platform-dbankcloud-com-dre.wec.dbankedge.cn CNAME .
 adguardnic.ddns.net CNAME .
 archie-vps.ddns.net CNAME .
-cloudflares.ddns.net CNAME .
 dnsresolver02.ddns.net CNAME .
 dnsvs.ddns.net CNAME .
 drkcloud.ddns.net CNAME .
@@ -3871,7 +3865,6 @@ doh3.kekew.info CNAME .
 adguard.kngnet.de CNAME .
 hdns.ksyun.com CNAME .
 adguard.laurenlaufman.com CNAME .
-dns.lihj.me CNAME .
 dns.lilith.cloud CNAME .
 dns.linkr.ninja CNAME .
 doh.dns1.lonet.org CNAME .
@@ -3892,6 +3885,7 @@ dns.moonwx.net CNAME .
 dns.motazhakim.com CNAME .
 dns.msxnet.ru CNAME .
 dns.muxinghe.cn CNAME .
+zapranet.my.id CNAME .
 vds2380673.my-ihor.ru CNAME .
 x210-131-219-118.static.xvps.ne.jp CNAME .
 httpdns.n.netease.com CNAME .
@@ -3919,7 +3913,6 @@ dns.privado.ovh CNAME .
 orpi.privado.ovh CNAME .
 oury.privado.ovh CNAME .
 dns.valbatos.pro.vn CNAME .
-dns.propheci.xyz CNAME .
 2.dnscrypt-cert.pumplex.com CNAME .
 httpdns.kg.qq.com CNAME .
 dns.weixin.qq.com CNAME .
@@ -3940,7 +3933,6 @@ jp.rslvr.eu CNAME .
 nl.rslvr.eu CNAME .
 sg.rslvr.eu CNAME .
 us.rslvr.eu CNAME .
-dns.safko.eu CNAME .
 adguard.sealyserver.com CNAME .
 dns.seiffert.me CNAME .
 adguard.serverrune.be CNAME .
@@ -3959,7 +3951,6 @@ httpdns.danuoyi.tbcache.com CNAME .
 adguard.tcpu.io CNAME .
 dns.techcpu.net CNAME .
 dns1.techeasy.org CNAME .
-homenet.telecomitalia.it CNAME .
 apne1.dns.terumi.club CNAME .
 guard.thefather.cloud CNAME .
 dns.thegoodsource.net CNAME .
@@ -4009,6 +4000,7 @@ alidns.com CNAME .
 aliyunhttpdns.com CNAME .
 anixlab.com CNAME .
 arcticstorm.ru CNAME .
+atris.cyou CNAME .
 b9c7dc4e-7dde-4903-935b-fd6ea59ca4fb.space CNAME .
 bancuh.com CNAME .
 baxtri.ru CNAME .
@@ -4016,9 +4008,10 @@ blockdns.com CNAME .
 c-dns.com CNAME .
 chlaebi.info CNAME .
 closetruth.date CNAME .
+cloudflaredns.com CNAME .
 cloudflareresolve.com CNAME .
+cynntex.fun CNAME .
 daverotaquio.net CNAME .
-deep-henchman-excuse.cfd CNAME .
 dehb.ru CNAME .
 digitallink.be CNAME .
 dnspod.com CNAME .
@@ -4030,7 +4023,6 @@ eymg5h77lfs6zhwzmv47gkh0a4r1f1ydfprzxidk.ir CNAME .
 gl33tch.pro CNAME .
 golegana.de CNAME .
 hanniel.tech CNAME .
-hfgx.shop CNAME .
 hsu.plus CNAME .
 httpdns.pro CNAME .
 incaseineeditoneday.com CNAME .
@@ -4043,9 +4035,10 @@ komo4ek.ru CNAME .
 kondrcloud.ru CNAME .
 kstdownload.com CNAME .
 kx-97795-tr.xyz CNAME .
-mikezhang.xyz CNAME .
+lesuo.top CNAME .
 minilla.store CNAME .
 msr177.com CNAME .
+myatris.sbs CNAME .
 mydevpn.eu CNAME .
 mysolod.xyz CNAME .
 myv2ray.cn CNAME .
@@ -4056,7 +4049,6 @@ openbld.net CNAME .
 paskam.xyz CNAME .
 pdnssrvagh.online CNAME .
 personal-proj-by-me.eu CNAME .
-petinom.online CNAME .
 publicdnsserver.com CNAME .
 qingmo.vip CNAME .
 renardbleu.dev CNAME .
@@ -4073,6 +4065,7 @@ uncensoreddns.org CNAME .
 wankey.top CNAME .
 wiqi.top CNAME .
 xbox-dns.ru CNAME .
+xholgm.top CNAME .
 xiaoxinhui.cn CNAME .
 xins.live CNAME .
 aattwwss.duckdns.org CNAME .
@@ -4109,6 +4102,7 @@ felipefalcao.me CNAME .
 findmethedns.info CNAME .
 adguard.firestrike-services.de CNAME .
 dns.mipauns.com CNAME .
+adguard.gbrossi.com.br CNAME .
 gclouddns.com CNAME .
 www.ggrbb.xyz CNAME .
 groupy.ga CNAME .
