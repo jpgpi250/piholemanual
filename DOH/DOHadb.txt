@@ -1,6 +1,6 @@
 [Adblock Plus]
 ! (o)DoH Adblock Plus file
-! Last updated: 2026-12-07 03:51:17 (UTC)
+! Last updated: 2026-12-08 03:42:14 (UTC)
 !
 ! Report issues at https://github.com/jpgpi250/piholemanual/issues
 !
@@ -803,7 +803,6 @@
 ||cloudflare-gateway.com^
 ||cloudflaredns.com^
 ||cloudflareresolve.com^
-||cloudflares.ddns.net^
 ||cloudns.bosco.ovh^
 ||cloudsrv.charitosnet.de^
 ||cluster-0.gac.edu^
@@ -1546,7 +1545,6 @@
 ||dns.liaozuheng.asia^
 ||dns.liberador.net^
 ||dns.libost.xyz^
-||dns.lihj.me^
 ||dns.lildinosaur.com^
 ||dns.lilith.cloud^
 ||dns.limitlessas.no^
@@ -1747,7 +1745,6 @@
 ||dns.privado.ovh^
 ||dns.privateservices.pro^
 ||dns.privilab.net^
-||dns.propheci.xyz^
 ||dns.proprietarypenguin.com^
 ||dns.prosto-helper.ru^
 ||dns.psociety.de^
@@ -1804,7 +1801,6 @@
 ||dns.rubyfish.cn^
 ||dns.rusmila.top^
 ||dns.safesurfer.co.nz^
-||dns.safko.eu^
 ||dns.sainternet.xyz^
 ||dns.sales-kbr.online^
 ||dns.saneaki.com^
@@ -2784,7 +2780,6 @@
 ||homeguard.sleziona.org^
 ||homejerem.duckdns.org^
 ||homelab.terabit.net.id^
-||homenet.telecomitalia.it^
 ||homita.id.vn^
 ||honor.cyvexadns.online^
 ||hope.wozcom.ru^
@@ -3141,7 +3136,6 @@
 ||mijoregner.de^
 ||mikatos.de^
 ||mikewaddick.com^
-||mikezhang.xyz^
 ||mikrobill.dns-cloud.net^
 ||mil01.dnscry.pt^
 ||mimir.magicaobscura.de^
@@ -3435,7 +3429,6 @@
 ||pers-dns.com^
 ||personal-proj-by-me.eu^
 ||petervp-adblock.duckdns.org^
-||petinom.online^
 ||phantom3c.net^
 ||philqoo.com^
 ||phl01.dnscry.pt^
@@ -4275,6 +4268,7 @@
 ||zal01.dnscry.pt^
 ||zanty123456.myasustor.com^
 ||zapacasa.ddns.net^
+||zapranet.my.id^
 ||zaziss.com^
 ||zdn.ro^
 ||zero.dns0.eu^
