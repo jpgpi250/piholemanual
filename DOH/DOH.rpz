@@ -1,9 +1,9 @@
 $TTL 30
-@ SOA jpgpi250.github.io. hostmaster.jpgpi250.github.io. 2612100339 86400 1800 604800 30
+@ SOA jpgpi250.github.io. hostmaster.jpgpi250.github.io. 2612110346 86400 1800 604800 30
  NS localhost.
 ;
 ; (o)DoH Response Policy Zones (RPZ)
-; Last updated: 2026-12-10 03:39:36 (UTC)
+; Last updated: 2026-12-11 03:46:57 (UTC)
 ;
 ; See https://jpgpi250.github.io/piholemanual/doc/Unbound%20response%20policy%20zones.pdf
 ; Report issues at https://github.com/jpgpi250/piholemanual/issues
@@ -754,7 +754,6 @@ blr01.dnscry.pt CNAME .
 tyo03.dnscry.pt CNAME .
 isb01.dnscry.pt CNAME .
 eyg01.dnscry.pt CNAME .
-cloudflaredns.com CNAME .
 lis02.dnscry.pt CNAME .
 bts01.dnscry.pt CNAME .
 ott01.dnscry.pt CNAME .
@@ -932,6 +931,7 @@ united-arab-emirates.privacy-dns.pw CNAME .
 adguard.ajinga.net CNAME .
 adguard.londonwebnerd.cloud CNAME .
 atris.cyou CNAME .
+cynntex.fun CNAME .
 deep-henchman-excuse.cfd CNAME .
 dns.cybertonic.tech CNAME .
 do-39574-tr.xyz CNAME .
@@ -982,8 +982,6 @@ de-dus.doh.sb CNAME .
 dns.maybe.icu CNAME .
 dns.k3nny.fr CNAME .
 tsm01.dnscry.pt CNAME .
-us-jac-w-p-1.nashkan.net CNAME .
-us-jac-w-f-1.nashkan.net CNAME .
 dns.tryk.app CNAME .
 adg.geili.me CNAME .
 sg-w-f-1.nashkan.net CNAME .
@@ -994,13 +992,11 @@ dnswebvsn.com CNAME .
 agh.gloom.nexus CNAME .
 zougloub.eu CNAME .
 dns.adfreedns.org CNAME .
-us-kan-w-f-1.nashkan.net CNAME .
 dns.netvpn.net CNAME .
 dns.sarakas.net CNAME .
 dns.chilimac.net CNAME .
 dns.eddi.net CNAME .
 doh.eddi.net CNAME .
-us-kan-w-p-1.nashkan.net CNAME .
 dns.narl.app CNAME .
 dns.christian.moe CNAME .
 dns.imchristian.de CNAME .
@@ -1085,7 +1081,6 @@ dns.warpnine.de CNAME .
 testaghome.meshkov.info CNAME .
 dns.skrep.in CNAME .
 sg-sin.doh.sb CNAME .
-de-fra-w-p-1.nashkan.net CNAME .
 home27.duckdns.org CNAME .
 adguard.maison.gifino.fr CNAME .
 adguard.depieri.net CNAME .
@@ -1110,7 +1105,6 @@ truta.org CNAME .
 dns.braene.com CNAME .
 ns.nwps.fi CNAME .
 dns.home.daniil.it CNAME .
-gb-cov-w-f-1.nashkan.net CNAME .
 doh2.gslb2.xfinity.com CNAME .
 sukidayo.eu.org CNAME .
 httpdns.meituan.com CNAME .
@@ -1146,7 +1140,6 @@ dns.goldplate.org CNAME .
 dns.ashleyjackson.net CNAME .
 dns.surfshark.com CNAME .
 arashi.eu.org CNAME .
-ns.net.kg CNAME .
 dns.haoxuan.xyz CNAME .
 www.maxfong.cc CNAME .
 dns.pizzari.me CNAME .
@@ -1296,9 +1289,6 @@ polisitogel.hair CNAME .
 qqmcfw.tech CNAME .
 xbcpb668.com CNAME .
 ines.zfn.uni-bremen.de CNAME .
-us-chi-w-p-1.nashkan.net CNAME .
-us-chi-w-f-1.nashkan.net CNAME .
-us-nyc-w-f-1.nashkan.net CNAME .
 blocker.thethorsens.org CNAME .
 pihole2.hoerli.net CNAME .
 dns.lars-lehmann.net CNAME .
@@ -1380,6 +1370,7 @@ dns.kusoneko.moe CNAME .
 tor.vasi.li CNAME .
 jp2.ooroot.com CNAME .
 ad.huyct.net CNAME .
+dns.guardmydns.com CNAME .
 droyd.top CNAME .
 resolver4.dns.openinternet.io CNAME .
 dns.listo.click CNAME .
@@ -1455,7 +1446,6 @@ uk-lon.doh.sb CNAME .
 resolv1.trash.net CNAME .
 resolv2.trash.net CNAME .
 resolv3.trash.net CNAME .
-gb-cov-w-p-1.nashkan.net CNAME .
 asia.tri-dns.net CNAME .
 nl.dns.privex.io CNAME .
 ns.trcnet.fi CNAME .
@@ -1485,7 +1475,6 @@ adguard.bonis.de CNAME .
 tbs01.dnscry.pt CNAME .
 waw02.dnscry.pt CNAME .
 tributh.net CNAME .
-dns.cctld.kg CNAME .
 doh.zknt.org CNAME .
 dns.kerekes.xyz CNAME .
 dns.iamninja.ru CNAME .
@@ -2464,6 +2453,7 @@ vps.poly-tank.jp CNAME .
 ns-child.soeda.jp CNAME .
 ns-child.ns-child.soeda.jp CNAME .
 xie.ke CNAME .
+ns.net.kg CNAME .
 outdoor.us.kg CNAME .
 dhlifeus-micro1.dns.3456.kr CNAME .
 dns.system.brianhong.kr CNAME .
@@ -2679,8 +2669,10 @@ au-syd-w-p-1.nashkan.net CNAME .
 de-fra-w-f-1.nashkan.net CNAME .
 de-fra-w-f-2.nashkan.net CNAME .
 de-fra-w-f-3.nashkan.net CNAME .
+de-fra-w-p-1.nashkan.net CNAME .
 fi-hel-w-p-1.nashkan.net CNAME .
 gb-cov-w-f-2.nashkan.net CNAME .
+gb-cov-w-p-1.nashkan.net CNAME .
 gb-lon-w-f-1.nashkan.net CNAME .
 gb-lon-w-p-1.nashkan.net CNAME .
 jp-tyo-w-p-1.nashkan.net CNAME .
@@ -2690,8 +2682,15 @@ nl-dro-w-p-1.nashkan.net CNAME .
 pl-waw-w-p-2.nashkan.net CNAME .
 tr-ist-w-p-2.nashkan.net CNAME .
 us-ash-w-f-1.nashkan.net CNAME .
+us-chi-w-f-1.nashkan.net CNAME .
+us-chi-w-p-1.nashkan.net CNAME .
 us-dal-w-p-1.nashkan.net CNAME .
+us-jac-w-f-1.nashkan.net CNAME .
+us-jac-w-p-1.nashkan.net CNAME .
+us-kan-w-f-1.nashkan.net CNAME .
+us-kan-w-p-1.nashkan.net CNAME .
 us-lax-w-f-1.nashkan.net CNAME .
+us-nyc-w-f-1.nashkan.net CNAME .
 resolv2.nettplus.net CNAME .
 adg5yvi.ngatngay.net CNAME .
 noxcrow.net CNAME .
@@ -3721,6 +3720,7 @@ dohsg.blahdns.com CNAME .
 dns.carter.me CNAME .
 alidns.cb1999.top CNAME .
 alidns2.cb1999.top CNAME .
+dns.cctld.kg CNAME .
 httpdns.cctv.com CNAME .
 httpdns.c.cdnhwc2.com CNAME .
 httpdns1.cc.cdnhwc5.com CNAME .
@@ -3892,6 +3892,7 @@ dns.motazhakim.com CNAME .
 dns.msxnet.ru CNAME .
 dns.muxinghe.cn CNAME .
 vds2380673.my-ihor.ru CNAME .
+gb-cov-w-f-1.nashkan.net CNAME .
 x210-131-219-118.static.xvps.ne.jp CNAME .
 httpdns.n.netease.com CNAME .
 httpdns-sdk.n.netease.com CNAME .
@@ -4012,8 +4013,8 @@ blockdns.com CNAME .
 c-dns.com CNAME .
 chlaebi.info CNAME .
 closetruth.date CNAME .
+cloudflaredns.com CNAME .
 cloudflareresolve.com CNAME .
-cynntex.fun CNAME .
 daverotaquio.net CNAME .
 dehb.ru CNAME .
 digitallink.be CNAME .
@@ -4022,6 +4023,7 @@ domain.name CNAME .
 egorovna.su CNAME .
 emmmmm.me CNAME .
 eymg5h77lfs6zhwzmv47gkh0a4r1f1ydfprzxidk.ir CNAME .
+farewellkou.click CNAME .
 gl33tch.pro CNAME .
 golegana.de CNAME .
 hanniel.tech CNAME .
@@ -4173,8 +4175,8 @@ doh.fullhosting.ru CNAME .
 dns.moklav.co.jp CNAME .
 dns.cleardns.io CNAME .
 ctif.hagezi.org CNAME .
+dns.sktr.com.tr CNAME .
 www.cloudflare-gateway.com CNAME .
-dns.guardmydns.com CNAME .
 dns.moraru.net CNAME .
 dns.csa-rz.de CNAME .
 mabuktogel.properties CNAME .
@@ -4239,7 +4241,6 @@ dns.24ping.ru CNAME .
 dns.avtomatika35.ru CNAME .
 hope.wozcom.ru CNAME .
 dns.rusmila.top CNAME .
-dns.sktr.com.tr CNAME .
 fee4alpha.win CNAME .
 dns.noidea.xin CNAME .
 315201.xyz CNAME .
@@ -4290,3 +4291,5 @@ dns.cooldns.one CNAME .
 us.dns.cooldns.one CNAME .
 dns.theazizi.ir CNAME .
 dns.enzonix.com CNAME .
+dns.edgy.network CNAME .
+ko-18948-tr.xyz CNAME .
