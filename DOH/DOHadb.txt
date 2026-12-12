@@ -1,6 +1,6 @@
 [Adblock Plus]
 ! (o)DoH Adblock Plus file
-! Last updated: 2026-12-10 04:09:41 (UTC)
+! Last updated: 2026-12-11 04:17:11 (UTC)
 !
 ! Report issues at https://github.com/jpgpi250/piholemanual/issues
 !
@@ -1273,6 +1273,7 @@
 ||dns.eddi.net^
 ||dns.edgeburnmedia.com^
 ||dns.edgeworkssystems.ca^
+||dns.edgy.network^
 ||dns.edison42.dev^
 ||dns.efficientdocuments.com^
 ||dns.ekinao.com^
@@ -2559,6 +2560,7 @@
 ||fanscloud.net^
 ||faradns.net^
 ||faradns2.net^
+||farewellkou.click^
 ||fargos2.dns.army^
 ||fauran-dns.duckdns.org^
 ||fdns1.dismail.de^
@@ -2983,6 +2985,7 @@
 ||kiwifunke.duckdns.org^
 ||kjmserwis.pl^
 ||knight1.de^
+||ko-18948-tr.xyz^
 ||kokesh.se^
 ||kolobok2.duckdns.org^
 ||kombaina.com^
