@@ -1,6 +1,6 @@
 [Adblock Plus]
 ! (o)DoH Adblock Plus file
-! Last updated: 2026-12-13 03:43:50 (UTC)
+! Last updated: 2026-12-14 04:04:11 (UTC)
 !
 ! Report issues at https://github.com/jpgpi250/piholemanual/issues
 !
@@ -1228,6 +1228,7 @@
 ||dns.developer.li^
 ||dns.dewei.dev^
 ||dns.dgea.fr^
+||dns.dget.top^
 ||dns.dhemant.observer^
 ||dns.diarbagus.id^
 ||dns.digitale-gesellschaft.ch^
@@ -1786,6 +1787,7 @@
 ||dns.retakecs.com^
 ||dns.reveliq.ai^
 ||dns.rewire.bd^
+||dns.reytech.web.id^
 ||dns.rgnv.dev^
 ||dns.rhscz.eu^
 ||dns.rin.sh^
@@ -2033,6 +2035,7 @@
 ||dns.zarchbox.fr^
 ||dns.zemows.industries^
 ||dns.zfsystem.tech^
+||dns.zfysora.com^
 ||dns.zky666.fun^
 ||dns.zmobiletech.com^
 ||dns.zombire.ru^
