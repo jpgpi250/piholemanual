@@ -1,9 +1,9 @@
 $TTL 30
-@ SOA jpgpi250.github.io. hostmaster.jpgpi250.github.io. 2612150344 86400 1800 604800 30
+@ SOA jpgpi250.github.io. hostmaster.jpgpi250.github.io. 2612160308 86400 1800 604800 30
  NS localhost.
 ;
 ; (o)DoH Response Policy Zones (RPZ)
-; Last updated: 2026-12-15 03:44:40 (UTC)
+; Last updated: 2026-12-16 03:08:50 (UTC)
 ;
 ; See https://jpgpi250.github.io/piholemanual/doc/Unbound%20response%20policy%20zones.pdf
 ; Report issues at https://github.com/jpgpi250/piholemanual/issues
@@ -891,6 +891,7 @@ dns.odinpl.com CNAME .
 dns.lermer.nl CNAME .
 de-ber.doh.sb CNAME .
 dns.petqa.ru CNAME .
+dns.ffnw.de CNAME .
 dns.3wv.de CNAME .
 ag.marschi.de CNAME .
 dns.murgi.de CNAME .
@@ -927,8 +928,10 @@ romania.privacy-dns.pw CNAME .
 switzerland.privacy-dns.pw CNAME .
 tujenasnaszato.xyz CNAME .
 united-arab-emirates.privacy-dns.pw CNAME .
+adguard.ajinga.net CNAME .
 adguard.londonwebnerd.cloud CNAME .
-xholgm.top CNAME .
+cynntex.fun CNAME .
+dns.cybertonic.tech CNAME .
 adg.yybyy.wiki CNAME .
 ads.hunga1k47.com CNAME .
 ag.brianlee.fun CNAME .
@@ -1085,7 +1088,6 @@ doh.sidnlabs.nl CNAME .
 dns.pnh.my.id CNAME .
 opennic1.eth-services.de CNAME .
 dns.kastner-online.de CNAME .
-ntwrkh.pro CNAME .
 dns.joey01245.nl CNAME .
 dns.neubsi.at CNAME .
 cube.neubsi.at CNAME .
@@ -1360,7 +1362,6 @@ tor.vasi.li CNAME .
 jp2.ooroot.com CNAME .
 ad.huyct.net CNAME .
 dns.guardmydns.com CNAME .
-droyd.top CNAME .
 resolver4.dns.openinternet.io CNAME .
 dns.listo.click CNAME .
 dns.asysec.com CNAME .
@@ -1506,12 +1507,12 @@ adguard.pggns.de CNAME .
 dnscache0.ns71.net CNAME .
 project-evoex.de CNAME .
 ns1.opennameserver.org CNAME .
+testguard.meexx.de CNAME .
 hshh.org CNAME .
 dns.yuu-g.net CNAME .
 dns.ares-taiwan.com CNAME .
 agh.printk.info CNAME .
 dnscache.e-utp.net CNAME .
-testguard.meexx.de CNAME .
 nat64.tuxis.nl CNAME .
 adblock-dot.dnswarden.com CNAME .
 adult-filter-dot.dnswarden.com CNAME .
@@ -2102,7 +2103,6 @@ tablet-anton.dns.internal.espresso-tasse.de CNAME .
 tablet-matthias.dns.internal.espresso-tasse.de CNAME .
 dns.exonip.de CNAME .
 dns2.fawz.de CNAME .
-dns.ffnw.de CNAME .
 resolve.fknw.de CNAME .
 eime.goip.de CNAME .
 grunwald-marc.de CNAME .
@@ -3368,7 +3368,6 @@ reniac.su CNAME .
 twoncorgi.su CNAME .
 ztv.su CNAME .
 ib.systems CNAME .
-dns.cybertonic.tech CNAME .
 dns.moraes.tech CNAME .
 dns.parsly.tech CNAME .
 dns.romain.tech CNAME .
@@ -3683,7 +3682,6 @@ dns.abhimankolte.com CNAME .
 vn.dns.abpvn.com CNAME .
 dns-lb.unpak.ac.id CNAME .
 dns2.afastserver.com CNAME .
-adguard.ajinga.net CNAME .
 rdjdns.ajraspi.xyz CNAME .
 diskstation.alexpollard.net CNAME .
 httpdns.alicdn.com CNAME .
@@ -4008,7 +4006,6 @@ chlaebi.info CNAME .
 closetruth.date CNAME .
 cloudflaredns.com CNAME .
 cloudflareresolve.com CNAME .
-cynntex.fun CNAME .
 daverotaquio.net CNAME .
 deep-henchman-excuse.cfd CNAME .
 dehb.ru CNAME .
@@ -4016,6 +4013,7 @@ digitallink.be CNAME .
 dnspod.com CNAME .
 do-39574-tr.xyz CNAME .
 domain.name CNAME .
+droyd.top CNAME .
 egorovna.su CNAME .
 emmmmm.me CNAME .
 eymg5h77lfs6zhwzmv47gkh0a4r1f1ydfprzxidk.ir CNAME .
@@ -4043,6 +4041,7 @@ mydevpn.eu CNAME .
 mysolod.xyz CNAME .
 myv2ray.cn CNAME .
 ningyan.top CNAME .
+ntwrkh.pro CNAME .
 nwps.fi CNAME .
 okado.online CNAME .
 openbld.net CNAME .
@@ -4065,6 +4064,7 @@ uncensoreddns.org CNAME .
 wankey.top CNAME .
 wiqi.top CNAME .
 xbox-dns.ru CNAME .
+xholgm.top CNAME .
 xiaoxinhui.cn CNAME .
 xins.live CNAME .
 aattwwss.duckdns.org CNAME .
@@ -4295,3 +4295,5 @@ dns.edgy.network CNAME .
 dns.dget.top CNAME .
 dns.reytech.web.id CNAME .
 dns.zfysora.com CNAME .
+dns.xdp.es CNAME .
+lite.xdp.es CNAME .
