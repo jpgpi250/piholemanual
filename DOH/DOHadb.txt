@@ -1,6 +1,6 @@
 [Adblock Plus]
 ! (o)DoH Adblock Plus file
-! Last updated: 2026-12-15 04:18:16 (UTC)
+! Last updated: 2026-12-16 03:42:49 (UTC)
 !
 ! Report issues at https://github.com/jpgpi250/piholemanual/issues
 !
@@ -2000,6 +2000,7 @@
 ||dns.wugui.zone^
 ||dns.xcapenet.ru^
 ||dns.xdefense.in^
+||dns.xdp.es^
 ||dns.xhost.tw^
 ||dns.xiaoxinhui.cn^
 ||dns.xinwujiang.cn^
@@ -3055,6 +3056,7 @@
 ||lion.yazilimatolye.com^
 ||lis01.dnscry.pt^
 ||lis02.dnscry.pt^
+||lite.xdp.es^
 ||llk01.dnscry.pt^
 ||loadlow.me^
 ||logs.danamas.net^
