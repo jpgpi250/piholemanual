@@ -1,9 +1,9 @@
 $TTL 30
-@ SOA jpgpi250.github.io. hostmaster.jpgpi250.github.io. 2612160308 86400 1800 604800 30
+@ SOA jpgpi250.github.io. hostmaster.jpgpi250.github.io. 2612170335 86400 1800 604800 30
  NS localhost.
 ;
 ; (o)DoH Response Policy Zones (RPZ)
-; Last updated: 2026-12-16 03:08:50 (UTC)
+; Last updated: 2026-12-17 03:35:13 (UTC)
 ;
 ; See https://jpgpi250.github.io/piholemanual/doc/Unbound%20response%20policy%20zones.pdf
 ; Report issues at https://github.com/jpgpi250/piholemanual/issues
@@ -721,7 +721,6 @@ sea01.dnscry.pt CNAME .
 jnb02.dnscry.pt CNAME .
 mel01.dnscry.pt CNAME .
 cph01.dnscry.pt CNAME .
-jkt01.dnscry.pt CNAME .
 helios.plan9dns.com CNAME .
 dnsdohnosafesearch.dnsforfamily.com CNAME .
 vno01.dnscry.pt CNAME .
@@ -752,15 +751,14 @@ bom02.dnscry.pt CNAME .
 dus02.dnscry.pt CNAME .
 rdd01.dnscry.pt CNAME .
 dus03.dnscry.pt CNAME .
-blr01.dnscry.pt CNAME .
 tyo03.dnscry.pt CNAME .
 isb01.dnscry.pt CNAME .
 eyg01.dnscry.pt CNAME .
+cloudflaredns.com CNAME .
 lis02.dnscry.pt CNAME .
 bts01.dnscry.pt CNAME .
 ott01.dnscry.pt CNAME .
 yyz02.dnscry.pt CNAME .
-family.dns.mullvad.net CNAME .
 fra02.dnscry.pt CNAME .
 sao01.dnscry.pt CNAME .
 akl01.dnscry.pt CNAME .
@@ -779,7 +777,6 @@ ncl01.dnscry.pt CNAME .
 man01.dnscry.pt CNAME .
 ams03.dnscry.pt CNAME .
 sgn01.dnscry.pt CNAME .
-haf01.dnscry.pt CNAME .
 dac01.dnscry.pt CNAME .
 ind01.dnscry.pt CNAME .
 tyo02.dnscry.pt CNAME .
@@ -920,7 +917,6 @@ securedns.vendorvista.xyz CNAME .
 catchen121299.top CNAME .
 dns.daarrk.tech CNAME .
 johneldenring.lol CNAME .
-kx-97795-tr.xyz CNAME .
 las-vegas.privacy-dns.pw CNAME .
 luxembourg.privacy-dns.pw CNAME .
 maqgie.xyz CNAME .
@@ -930,8 +926,12 @@ tujenasnaszato.xyz CNAME .
 united-arab-emirates.privacy-dns.pw CNAME .
 adguard.ajinga.net CNAME .
 adguard.londonwebnerd.cloud CNAME .
+atris.cyou CNAME .
 cynntex.fun CNAME .
 dns.cybertonic.tech CNAME .
+do-39574-tr.xyz CNAME .
+hfgx.shop CNAME .
+xholgm.top CNAME .
 adg.yybyy.wiki CNAME .
 ads.hunga1k47.com CNAME .
 ag.brianlee.fun CNAME .
@@ -1338,6 +1338,7 @@ adguard.dantynes.cyou CNAME .
 dns.354688.xyz CNAME .
 dns.hotta.page CNAME .
 dns.sstomp.nl CNAME .
+jkt01.dnscry.pt CNAME .
 jabber-germany.de CNAME .
 www.jabber-germany.de CNAME .
 www.masters-of-cloud.de CNAME .
@@ -1362,6 +1363,7 @@ tor.vasi.li CNAME .
 jp2.ooroot.com CNAME .
 ad.huyct.net CNAME .
 dns.guardmydns.com CNAME .
+droyd.top CNAME .
 resolver4.dns.openinternet.io CNAME .
 dns.listo.click CNAME .
 dns.asysec.com CNAME .
@@ -1404,6 +1406,7 @@ dns.pccoach.nl CNAME .
 adguard.hartley.cloud CNAME .
 doh.archuser.org CNAME .
 dns.cahlen.com CNAME .
+multi.dns.marbledfennec.net CNAME .
 dns.scott-smith.us CNAME .
 us-saj-w-p-1.nashkan.net CNAME .
 us-saj-w-f-1.nashkan.net CNAME .
@@ -1449,6 +1452,7 @@ dns.grqu.de CNAME .
 dns.adnull.com CNAME .
 dns.deadsec.net CNAME .
 affsoft.cc CNAME .
+haf01.dnscry.pt CNAME .
 dns.bermeitinger.eu CNAME .
 adguard.ruby.ci CNAME .
 adblock.leenit.kr CNAME .
@@ -1461,6 +1465,7 @@ doh.suche.org CNAME .
 es-ma.foxyfy.net CNAME .
 adguard.bonis.de CNAME .
 tbs01.dnscry.pt CNAME .
+family.dns.mullvad.net CNAME .
 waw02.dnscry.pt CNAME .
 tributh.net CNAME .
 dns.cctld.kg CNAME .
@@ -3079,6 +3084,7 @@ adguard.app.sabino.pro CNAME .
 xiaoxie.pro CNAME .
 adl01.dnscry.pt CNAME .
 bei01.dnscry.pt CNAME .
+blr01.dnscry.pt CNAME .
 gdn01.dnscry.pt CNAME .
 iev01.dnscry.pt CNAME .
 ped01.dnscry.pt CNAME .
@@ -3882,7 +3888,6 @@ dns.motazhakim.com CNAME .
 dns.msxnet.ru CNAME .
 dns.muxinghe.cn CNAME .
 vds2380673.my-ihor.ru CNAME .
-gb-cov-w-f-1.nashkan.net CNAME .
 x210-131-219-118.static.xvps.ne.jp CNAME .
 httpdns.n.netease.com CNAME .
 httpdns-sdk.n.netease.com CNAME .
@@ -3996,7 +4001,6 @@ alidns.com CNAME .
 aliyunhttpdns.com CNAME .
 anixlab.com CNAME .
 arcticstorm.ru CNAME .
-atris.cyou CNAME .
 b9c7dc4e-7dde-4903-935b-fd6ea59ca4fb.space CNAME .
 bancuh.com CNAME .
 baxtri.ru CNAME .
@@ -4004,16 +4008,13 @@ blockdns.com CNAME .
 c-dns.com CNAME .
 chlaebi.info CNAME .
 closetruth.date CNAME .
-cloudflaredns.com CNAME .
 cloudflareresolve.com CNAME .
 daverotaquio.net CNAME .
 deep-henchman-excuse.cfd CNAME .
 dehb.ru CNAME .
 digitallink.be CNAME .
 dnspod.com CNAME .
-do-39574-tr.xyz CNAME .
 domain.name CNAME .
-droyd.top CNAME .
 egorovna.su CNAME .
 emmmmm.me CNAME .
 eymg5h77lfs6zhwzmv47gkh0a4r1f1ydfprzxidk.ir CNAME .
@@ -4021,7 +4022,6 @@ farewellkou.click CNAME .
 gl33tch.pro CNAME .
 golegana.de CNAME .
 hanniel.tech CNAME .
-hfgx.shop CNAME .
 hsu.plus CNAME .
 httpdns.pro CNAME .
 incaseineeditoneday.com CNAME .
@@ -4033,6 +4033,7 @@ khome.site CNAME .
 komo4ek.ru CNAME .
 kondrcloud.ru CNAME .
 kstdownload.com CNAME .
+kx-97795-tr.xyz CNAME .
 lesuo.top CNAME .
 minilla.store CNAME .
 msr177.com CNAME .
@@ -4064,7 +4065,6 @@ uncensoreddns.org CNAME .
 wankey.top CNAME .
 wiqi.top CNAME .
 xbox-dns.ru CNAME .
-xholgm.top CNAME .
 xiaoxinhui.cn CNAME .
 xins.live CNAME .
 aattwwss.duckdns.org CNAME .
@@ -4297,3 +4297,6 @@ dns.reytech.web.id CNAME .
 dns.zfysora.com CNAME .
 dns.xdp.es CNAME .
 lite.xdp.es CNAME .
+hungary.privacy-dns.pw CNAME .
+india.privacy-dns.pw CNAME .
+sweden.privacy-dns.pw CNAME .
