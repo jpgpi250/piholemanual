@@ -1,6 +1,6 @@
 [Adblock Plus]
 ! (o)DoH Adblock Plus file
-! Last updated: 2026-12-16 03:42:49 (UTC)
+! Last updated: 2026-12-17 04:08:57 (UTC)
 !
 ! Report issues at https://github.com/jpgpi250/piholemanual/issues
 !
@@ -2632,7 +2632,6 @@
 ||gammesfeld.eu^
 ||gatepro.duckdns.org^
 ||gateway.fomichev.cloud^
-||gb-cov-w-f-1.nashkan.net^
 ||gb-cov-w-f-2.nashkan.net^
 ||gb-cov-w-p-1.nashkan.net^
 ||gb-lon-w-f-1.nashkan.net^
@@ -2840,6 +2839,7 @@
 ||httpdnsmultiapivip.meituan.com^
 ||httpdnsvip.meituan.com^
 ||httpsdns.baidu.com^
+||hungary.privacy-dns.pw^
 ||huntllcx.cn^
 ||huv01.dnscry.pt^
 ||hydra.plan9-ns1.com^
@@ -2868,6 +2868,7 @@
 ||inadsware.ddns.net^
 ||incaseineeditoneday.com^
 ||ind01.dnscry.pt^
+||india.privacy-dns.pw^
 ||ines.zfn.uni-bremen.de^
 ||inpssh.online^
 ||internetfilterpayson.duckdns.org^
@@ -3172,6 +3173,7 @@
 ||muc01.dnscry.pt^
 ||muli.stusta.mhn.de^
 ||multeng.ydns.eu^
+||multi.dns.marbledfennec.net^
 ||muppy.pnamae.com^
 ||murzmdns.duckdns.org^
 ||muxyuji.ru^
@@ -3823,6 +3825,7 @@
 ||sw1.cloud-test.ru^
 ||swagatosikdar.in^
 ||swe.try-dns.com^
+||sweden.privacy-dns.pw^
 ||sweethome.in.eu.org^
 ||switch.ch^
 ||switzerland.privacy-dns.pw^
