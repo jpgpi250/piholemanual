@@ -1,6 +1,6 @@
 [Adblock Plus]
 ! (o)DoH Adblock Plus file
-! Last updated: 2026-12-17 04:08:57 (UTC)
+! Last updated: 2026-12-18 04:16:36 (UTC)
 !
 ! Report issues at https://github.com/jpgpi250/piholemanual/issues
 !
@@ -2864,6 +2864,7 @@
 ||iki.at9.eu^
 ||imaal.byu.edu^
 ||immich.rokian.net^
+||imperio.top^
 ||in-blr.doh.sb^
 ||inadsware.ddns.net^
 ||incaseineeditoneday.com^
