@@ -1,6 +1,6 @@
 [Adblock Plus]
 ! (o)DoH Adblock Plus file
-! Last updated: 2026-12-19 03:48:51 (UTC)
+! Last updated: 2026-12-20 03:47:06 (UTC)
 !
 ! Report issues at https://github.com/jpgpi250/piholemanual/issues
 !
@@ -130,6 +130,7 @@
 ||adblock.leenit.kr^
 ||adblock.lux1.dns.nixnet.xyz^
 ||adblock.lv1.dns.nixnet.xyz^
+||adblock.mask.ad^
 ||adblock.mydns.network^
 ||adblock.ny1.dns.nixnet.xyz^
 ||adblock.opendoh.com^
@@ -151,6 +152,7 @@
 ||adfreemb.duckdns.org^
 ||adg-home.duckdns.org^
 ||adg-nl.h4nt3r.com^
+||adg-s1.delton.site^
 ||adg-s2.delton.site^
 ||adg-s3.delton.site^
 ||adg.041312.xyz^
@@ -177,6 +179,7 @@
 ||adg.tshost.no^
 ||adg.twilightparadox.com^
 ||adg.yybyy.wiki^
+||adg1.minhtuan.name.vn^
 ||adg5yvi.ngatngay.net^
 ||adgaurd.kazhdom.ir^
 ||adgaurd.lingmont.net^
@@ -200,6 +203,7 @@
 ||adguard-us1.cloudmini.net^
 ||adguard-us2.cloudmini.net^
 ||adguard-vn2.cloudmini.net^
+||adguard.0325.ru^
 ||adguard.134514.xyz^
 ||adguard.19151120.xyz^
 ||adguard.aa4.co.uk^
@@ -266,6 +270,7 @@
 ||adguard.eyadmojahed.ddnsgeek.com^
 ||adguard.fam-rodenburg.nl^
 ||adguard.firestrike-services.de^
+||adguard.fraiss-kollmanitsch.at^
 ||adguard.frece.de^
 ||adguard.gambini.org^
 ||adguard.gattow.com^
@@ -307,6 +312,7 @@
 ||adguard.llf520.dpdns.org^
 ||adguard.londonwebnerd.cloud^
 ||adguard.lspcr.space^
+||adguard.lubchenkoys.ru^
 ||adguard.lucarius.nl^
 ||adguard.maison.gifino.fr^
 ||adguard.manmademagic.com^
@@ -818,6 +824,7 @@
 ||comss.ru^
 ||connect-with.click^
 ||connectdns.hardon.cc^
+||contact.40spb.uk^
 ||contacts.dehb.ru^
 ||corancy.ddnsfree.com^
 ||cossxiu.ga^
@@ -951,6 +958,8 @@
 ||dns-east.tylerwahl.com^
 ||dns-family.adguard.com^
 ||dns-family.esegece.com^
+||dns-filter.fmt-2.serverforge.org^
+||dns-filter.serverforge.org^
 ||dns-free.link^
 ||dns-gcp.aaflalo.me^
 ||dns-guard1.cryptroute.com^
@@ -1048,6 +1057,7 @@
 ||dns.alekberg.net^
 ||dns.alidns.com^
 ||dns.aliyun.com^
+||dns.alkhateb.de^
 ||dns.alloxr.info^
 ||dns.almir1904.eu^
 ||dns.alvosec.com^
@@ -1224,6 +1234,7 @@
 ||dns.deltain.ru^
 ||dns.demon-inc.tw^
 ||dns.deshaveu.com^
+||dns.deuzenne.net^
 ||dns.dev-umbrellagov.com^
 ||dns.developer.li^
 ||dns.dewei.dev^
@@ -1274,7 +1285,6 @@
 ||dns.eddi.net^
 ||dns.edgeburnmedia.com^
 ||dns.edgeworkssystems.ca^
-||dns.edgy.network^
 ||dns.edison42.dev^
 ||dns.efficientdocuments.com^
 ||dns.ekinao.com^
@@ -1790,6 +1800,7 @@
 ||dns.reytech.web.id^
 ||dns.rgnv.dev^
 ||dns.rhscz.eu^
+||dns.rhz.bid^
 ||dns.rin.sh^
 ||dns.rinux.win^
 ||dns.rjls.me^
@@ -3224,6 +3235,7 @@
 ||naujas123.duckdns.org^
 ||naw01.dnscry.pt^
 ||ncl01.dnscry.pt^
+||nd.knnomsk.ru^
 ||nd.lgprk.com^
 ||ndns.233py.com^
 ||neatdns.ustclug.org^
@@ -3398,6 +3410,7 @@
 ||p1.freedns.controld.com^
 ||p2.freedns.controld.com^
 ||p3.freedns.controld.com^
+||p30.adg1.minhtuan.name.vn^
 ||pablo-smartdns.duckdns.org^
 ||pad3w.pp.ua^
 ||padermail.net^
@@ -3646,6 +3659,7 @@
 ||s1.s2.shahramv1.site^
 ||s1.srch.top^
 ||s1.yushuncompany.com^
+||s10.adg1.minhtuan.name.vn^
 ||s2.d3mik.ru^
 ||s2.eniqx.online^
 ||s3-api.arashi.solutions^
@@ -3686,6 +3700,7 @@
 ||sea01.dnscry.pt^
 ||sec.dns.mefodievka.top^
 ||sec.iamninja.ru^
+||secdnsencr.duckdns.org^
 ||secondary.dns.seia.io^
 ||secondary.dns.yandex.ru^
 ||secondary.family.dns.yandex.ru^
@@ -4027,6 +4042,7 @@
 ||v971850.macloud.host^
 ||vadim.online^
 ||vasiliysoldatkin.ru^
+||vasya-dns.duckdns.org^
 ||vasya-sad.px.i81.ru^
 ||vasya.hr.i81.ru^
 ||vasya.vd.i81.ru^
