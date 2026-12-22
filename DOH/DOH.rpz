@@ -1,9 +1,9 @@
 $TTL 30
-@ SOA jpgpi250.github.io. hostmaster.jpgpi250.github.io. 2612210344 86400 1800 604800 30
+@ SOA jpgpi250.github.io. hostmaster.jpgpi250.github.io. 2612220310 86400 1800 604800 30
  NS localhost.
 ;
 ; (o)DoH Response Policy Zones (RPZ)
-; Last updated: 2026-12-21 03:44:13 (UTC)
+; Last updated: 2026-12-22 03:10:18 (UTC)
 ;
 ; See https://jpgpi250.github.io/piholemanual/doc/Unbound%20response%20policy%20zones.pdf
 ; Report issues at https://github.com/jpgpi250/piholemanual/issues
@@ -864,7 +864,6 @@ dns.weixin.qq.com.cn CNAME .
 dns.flymc.cc CNAME .
 doh.233py.com CNAME .
 doh.totoro.pub CNAME .
-bne01.dnscry.pt CNAME .
 dns.jiyi.eu CNAME .
 ad.justincounts.com CNAME .
 jp-nrt.doh.sb CNAME .
@@ -878,7 +877,6 @@ dns.falkenthal.org CNAME .
 adg.jnorton.us CNAME .
 performance.gosami.xyz CNAME .
 dns.13evl.com CNAME .
-gva01.dnscry.pt CNAME .
 dns.b33.space CNAME .
 hk-hkg.doh.sb CNAME .
 doh.jeroenhd.nl CNAME .
@@ -977,7 +975,6 @@ dns.imaicool.com CNAME .
 de-dus.doh.sb CNAME .
 dns.maybe.icu CNAME .
 dns.k3nny.fr CNAME .
-tsm01.dnscry.pt CNAME .
 dns.tryk.app CNAME .
 adg.geili.me CNAME .
 dns.7vpn.com CNAME .
@@ -1034,7 +1031,6 @@ dns.kebree.fr CNAME .
 dns.freopc.fr CNAME .
 dns.maitrekuc.fr CNAME .
 dns.mestdag.fr CNAME .
-mil01.dnscry.pt CNAME .
 doh.funil.de CNAME .
 opennic2.i2pd.xyz CNAME .
 dns.albony.xyz CNAME .
@@ -1322,7 +1318,6 @@ dns.korzhyk.pp.ua CNAME .
 doh.futa.app CNAME .
 de-fra.doh.sb CNAME .
 galileo.math.unipd.it CNAME .
-fnt01.dnscry.pt CNAME .
 pluton.plan9-dns.com CNAME .
 dns.mikrotikrumahan.my.id CNAME .
 dns.886886886.xyz CNAME .
@@ -1340,7 +1335,6 @@ adguard.dantynes.cyou CNAME .
 dns.354688.xyz CNAME .
 dns.hotta.page CNAME .
 dns.sstomp.nl CNAME .
-jkt01.dnscry.pt CNAME .
 jabber-germany.de CNAME .
 www.jabber-germany.de CNAME .
 www.masters-of-cloud.de CNAME .
@@ -1365,7 +1359,6 @@ tor.vasi.li CNAME .
 jp2.ooroot.com CNAME .
 ad.huyct.net CNAME .
 dns.guardmydns.com CNAME .
-droyd.top CNAME .
 resolver4.dns.openinternet.io CNAME .
 dns.listo.click CNAME .
 dns.asysec.com CNAME .
@@ -1422,7 +1415,6 @@ dns.redvau.lt CNAME .
 dns.vault81.de CNAME .
 dns.qrtz.club CNAME .
 dns.ronc.ru CNAME .
-sjc01.dnscry.pt CNAME .
 dns.chadeyron.fr CNAME .
 vd.i81.ru CNAME .
 dns-1.wil.cloud CNAME .
@@ -1455,7 +1447,6 @@ dns.grqu.de CNAME .
 dns.adnull.com CNAME .
 dns.deadsec.net CNAME .
 affsoft.cc CNAME .
-haf01.dnscry.pt CNAME .
 dns.bermeitinger.eu CNAME .
 adguard.ruby.ci CNAME .
 adblock.leenit.kr CNAME .
@@ -1467,7 +1458,6 @@ www.morbitzer.de CNAME .
 doh.suche.org CNAME .
 es-ma.foxyfy.net CNAME .
 adguard.bonis.de CNAME .
-tbs01.dnscry.pt CNAME .
 family.dns.mullvad.net CNAME .
 waw02.dnscry.pt CNAME .
 tributh.net CNAME .
@@ -3031,13 +3021,22 @@ xiaoxie.pro CNAME .
 adl01.dnscry.pt CNAME .
 bei01.dnscry.pt CNAME .
 blr01.dnscry.pt CNAME .
+bne01.dnscry.pt CNAME .
+fnt01.dnscry.pt CNAME .
 gdn01.dnscry.pt CNAME .
+gva01.dnscry.pt CNAME .
+haf01.dnscry.pt CNAME .
 iev01.dnscry.pt CNAME .
+jkt01.dnscry.pt CNAME .
+mil01.dnscry.pt CNAME .
 ped01.dnscry.pt CNAME .
 per01.dnscry.pt CNAME .
 rix01.dnscry.pt CNAME .
+sjc01.dnscry.pt CNAME .
 sjc02.dnscry.pt CNAME .
 skg01.dnscry.pt CNAME .
+tbs01.dnscry.pt CNAME .
+tsm01.dnscry.pt CNAME .
 vte01.dnscry.pt CNAME .
 dns.dobre.pt CNAME .
 gdns.end.pub CNAME .
@@ -3959,6 +3958,7 @@ dehb.ru CNAME .
 digitallink.be CNAME .
 dnspod.com CNAME .
 domain.name CNAME .
+droyd.top CNAME .
 egorovna.su CNAME .
 emmmmm.me CNAME .
 eymg5h77lfs6zhwzmv47gkh0a4r1f1ydfprzxidk.ir CNAME .
@@ -4275,3 +4275,4 @@ dns2.pc-assist.ru CNAME .
 fei.youtop.top CNAME .
 dns.plasx.win CNAME .
 nxs.likeoo.xyz CNAME .
+doh.yspv.ru CNAME .
