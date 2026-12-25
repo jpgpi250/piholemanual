@@ -1,6 +1,6 @@
 [Adblock Plus]
 ! (o)DoH Adblock Plus file
-! Last updated: 2026-12-23 04:02:18 (UTC)
+! Last updated: 2026-12-24 04:19:55 (UTC)
 !
 ! Report issues at https://github.com/jpgpi250/piholemanual/issues
 !
@@ -2368,6 +2368,7 @@
 ||doh.onedns.net^
 ||doh.opendns.com^
 ||doh.opennic.glue^
+||doh.opzmdns.pp.ua^
 ||doh.palapa.net.id^
 ||doh.phdns1.lonet.org^
 ||doh.phdns2.lonet.org^
@@ -2430,6 +2431,7 @@
 ||doh.xorlet.ru^
 ||doh.xyz^
 ||doh.yandex.net^
+||doh.yspv.ru^
 ||doh.ywhost.com^
 ||doh.zhongbr.uk^
 ||doh.zknt.org^
@@ -3317,7 +3319,6 @@
 ||nsec.arnor.org^
 ||nsnacho.sytes.net^
 ||nsown.com^
-||ntwrkh.pro^
 ||nue01.dnscry.pt^
 ||nvi-dns.bitdefender.net^
 ||nwps.fi^
