@@ -1,9 +1,9 @@
 $TTL 30
-@ SOA jpgpi250.github.io. hostmaster.jpgpi250.github.io. 2612240345 86400 1800 604800 30
+@ SOA jpgpi250.github.io. hostmaster.jpgpi250.github.io. 2612250317 86400 1800 604800 30
  NS localhost.
 ;
 ; (o)DoH Response Policy Zones (RPZ)
-; Last updated: 2026-12-24 03:45:48 (UTC)
+; Last updated: 2026-12-25 03:17:10 (UTC)
 ;
 ; See https://jpgpi250.github.io/piholemanual/doc/Unbound%20response%20policy%20zones.pdf
 ; Report issues at https://github.com/jpgpi250/piholemanual/issues
@@ -924,14 +924,11 @@ switzerland.privacy-dns.pw CNAME .
 tujenasnaszato.xyz CNAME .
 united-arab-emirates.privacy-dns.pw CNAME .
 adguard.ajinga.net CNAME .
-atris.cyou CNAME .
 cynntex.fun CNAME .
-deep-henchman-excuse.cfd CNAME .
 dns.cybertonic.tech CNAME .
 do-39574-tr.xyz CNAME .
 hfgx.shop CNAME .
 myatris.sbs CNAME .
-xholgm.top CNAME .
 adg.yybyy.wiki CNAME .
 ads.hunga1k47.com CNAME .
 ag.brianlee.fun CNAME .
@@ -984,7 +981,6 @@ dnswebvsn.com CNAME .
 agh.gloom.nexus CNAME .
 zougloub.eu CNAME .
 dns.adfreedns.org CNAME .
-dns.netvpn.net CNAME .
 dns.sarakas.net CNAME .
 dns.chilimac.net CNAME .
 dns.eddi.net CNAME .
@@ -1321,7 +1317,6 @@ galileo.math.unipd.it CNAME .
 pluton.plan9-dns.com CNAME .
 dns.mikrotikrumahan.my.id CNAME .
 dns.886886886.xyz CNAME .
-dnsenc.com CNAME .
 alpha-dns.quad9.net CNAME .
 doh.asia.dnswarden.com CNAME .
 doh.eu.dnswarden.com CNAME .
@@ -3583,6 +3578,7 @@ chewbacca.meganerd.nl CNAME .
 de.teradns.org CNAME .
 dns.melalandia.tk CNAME .
 dns.wevpn.com CNAME .
+dnsenc.com CNAME .
 dns-weblock.wevpn.com CNAME .
 doh.infotek.net.id CNAME .
 doh.iucc.ac.il CNAME .
@@ -3832,6 +3828,7 @@ httpdns.n.netease.com CNAME .
 httpdns-sdk.n.netease.com CNAME .
 rockstars.netphoenix.ru CNAME .
 dns.netrve.net CNAME .
+dns.netvpn.net CNAME .
 doh.nexen.cloud CNAME .
 anycast.nextdns.io CNAME .
 edge.nextdns.io CNAME .
@@ -3944,6 +3941,7 @@ aliyunhttpdns.com CNAME .
 anixlab.com CNAME .
 arcticstorm.ru CNAME .
 askordom.ru CNAME .
+atris.cyou CNAME .
 b9c7dc4e-7dde-4903-935b-fd6ea59ca4fb.space CNAME .
 bancuh.com CNAME .
 baxtri.ru CNAME .
@@ -3953,6 +3951,7 @@ chlaebi.info CNAME .
 closetruth.date CNAME .
 cloudflareresolve.com CNAME .
 daverotaquio.net CNAME .
+deep-henchman-excuse.cfd CNAME .
 dehb.ru CNAME .
 digitallink.be CNAME .
 dnspod.com CNAME .
@@ -4004,6 +4003,7 @@ v0dka.ru CNAME .
 wankey.top CNAME .
 wiqi.top CNAME .
 xbox-dns.ru CNAME .
+xholgm.top CNAME .
 xiaoxinhui.cn CNAME .
 xins.live CNAME .
 aattwwss.duckdns.org CNAME .
@@ -4117,7 +4117,6 @@ dns.cleardns.io CNAME .
 dns.sktr.com.tr CNAME .
 ctif.hagezi.org CNAME .
 www.cloudflare-gateway.com CNAME .
-dns.guardmydns.com CNAME .
 dns.moraru.net CNAME .
 dns.csa-rz.de CNAME .
 mabuktogel.properties CNAME .
@@ -4273,5 +4272,5 @@ dns2.pc-assist.ru CNAME .
 fei.youtop.top CNAME .
 dns.plasx.win CNAME .
 nxs.likeoo.xyz CNAME .
-doh.yspv.ru CNAME .
 doh.opzmdns.pp.ua CNAME .
+local.sufly.top CNAME .
