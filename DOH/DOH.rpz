@@ -1,9 +1,9 @@
 $TTL 30
-@ SOA jpgpi250.github.io. hostmaster.jpgpi250.github.io. 2612250317 86400 1800 604800 30
+@ SOA jpgpi250.github.io. hostmaster.jpgpi250.github.io. 2612260344 86400 1800 604800 30
  NS localhost.
 ;
 ; (o)DoH Response Policy Zones (RPZ)
-; Last updated: 2026-12-25 03:17:10 (UTC)
+; Last updated: 2026-12-26 03:44:10 (UTC)
 ;
 ; See https://jpgpi250.github.io/piholemanual/doc/Unbound%20response%20policy%20zones.pdf
 ; Report issues at https://github.com/jpgpi250/piholemanual/issues
@@ -619,7 +619,6 @@ kronos.plan9-dns.com CNAME .
 privacy.plumedns.com CNAME .
 lindung.pp.ua CNAME .
 virga.pp.ua CNAME .
-dns.practicallyunhackable.com CNAME .
 doh.qis.io CNAME .
 ns1.qquack.org CNAME .
 dns.quiet.rocks CNAME .
@@ -928,7 +927,6 @@ cynntex.fun CNAME .
 dns.cybertonic.tech CNAME .
 do-39574-tr.xyz CNAME .
 hfgx.shop CNAME .
-myatris.sbs CNAME .
 adg.yybyy.wiki CNAME .
 ads.hunga1k47.com CNAME .
 ag.brianlee.fun CNAME .
@@ -981,6 +979,7 @@ dnswebvsn.com CNAME .
 agh.gloom.nexus CNAME .
 zougloub.eu CNAME .
 dns.adfreedns.org CNAME .
+dns.netvpn.net CNAME .
 dns.sarakas.net CNAME .
 dns.chilimac.net CNAME .
 dns.eddi.net CNAME .
@@ -1953,6 +1952,7 @@ gaia.plonknet.com CNAME .
 uranus.plonknet.com CNAME .
 muppy.pnamae.com CNAME .
 dns2.porteii.com CNAME .
+dns.practicallyunhackable.com CNAME .
 ny.pramanik.com CNAME .
 dns2.prima-solusindo.com CNAME .
 privatebard.com CNAME .
@@ -3769,7 +3769,6 @@ dns.hshoe.cn CNAME .
 dnsguard.hte.vn CNAME .
 dns.huanmave.cc CNAME .
 httpdns.huaweicloud.com CNAME .
-d.hxhd.cc CNAME .
 dns.hyas.com CNAME .
 dns-us.ibmcloud.top CNAME .
 mask-canary.icloud.com CNAME .
@@ -3803,7 +3802,6 @@ hdns.ksyun.com CNAME .
 adguard.laurenlaufman.com CNAME .
 dns.lilith.cloud CNAME .
 dns.linkr.ninja CNAME .
-adguard.londonwebnerd.cloud CNAME .
 doh.dns1.lonet.org CNAME .
 doh.lujiacai.top CNAME .
 dns.lululu.dev CNAME .
@@ -3828,7 +3826,6 @@ httpdns.n.netease.com CNAME .
 httpdns-sdk.n.netease.com CNAME .
 rockstars.netphoenix.ru CNAME .
 dns.netrve.net CNAME .
-dns.netvpn.net CNAME .
 doh.nexen.cloud CNAME .
 anycast.nextdns.io CNAME .
 edge.nextdns.io CNAME .
@@ -3931,7 +3928,6 @@ httpdns.zybang.com CNAME .
 20010114.xyz CNAME .
 233py.com CNAME .
 959818.xyz CNAME .
-abluehope.com CNAME .
 abpvn.org CNAME .
 adfight.ru CNAME .
 aghdns.com CNAME .
@@ -3941,7 +3937,6 @@ aliyunhttpdns.com CNAME .
 anixlab.com CNAME .
 arcticstorm.ru CNAME .
 askordom.ru CNAME .
-atris.cyou CNAME .
 b9c7dc4e-7dde-4903-935b-fd6ea59ca4fb.space CNAME .
 bancuh.com CNAME .
 baxtri.ru CNAME .
@@ -3976,6 +3971,7 @@ kondrcloud.ru CNAME .
 kstdownload.com CNAME .
 minilla.store CNAME .
 msr177.com CNAME .
+myatris.sbs CNAME .
 mydevpn.eu CNAME .
 mysolod.xyz CNAME .
 myv2ray.cn CNAME .
@@ -4106,6 +4102,7 @@ ns1.1899.com.mx CNAME .
 ns2.1899.com.mx CNAME .
 dns.5ososea.com CNAME .
 jp.68360612.xyz CNAME .
+atris.cyou CNAME .
 mask-api.icloud.com CNAME .
 www.rethinkdns.com CNAME .
 beatquantum.com CNAME .
@@ -4272,5 +4269,6 @@ dns2.pc-assist.ru CNAME .
 fei.youtop.top CNAME .
 dns.plasx.win CNAME .
 nxs.likeoo.xyz CNAME .
+doh.yspv.ru CNAME .
 doh.opzmdns.pp.ua CNAME .
 local.sufly.top CNAME .
