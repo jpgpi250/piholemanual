@@ -1,9 +1,9 @@
 $TTL 30
-@ SOA jpgpi250.github.io. hostmaster.jpgpi250.github.io. 2612260344 86400 1800 604800 30
+@ SOA jpgpi250.github.io. hostmaster.jpgpi250.github.io. 2612270309 86400 1800 604800 30
  NS localhost.
 ;
 ; (o)DoH Response Policy Zones (RPZ)
-; Last updated: 2026-12-26 03:44:10 (UTC)
+; Last updated: 2026-12-27 03:09:33 (UTC)
 ;
 ; See https://jpgpi250.github.io/piholemanual/doc/Unbound%20response%20policy%20zones.pdf
 ; Report issues at https://github.com/jpgpi250/piholemanual/issues
@@ -753,7 +753,6 @@ dus03.dnscry.pt CNAME .
 tyo03.dnscry.pt CNAME .
 isb01.dnscry.pt CNAME .
 eyg01.dnscry.pt CNAME .
-cloudflaredns.com CNAME .
 lis02.dnscry.pt CNAME .
 bts01.dnscry.pt CNAME .
 ott01.dnscry.pt CNAME .
@@ -922,9 +921,6 @@ romania.privacy-dns.pw CNAME .
 switzerland.privacy-dns.pw CNAME .
 tujenasnaszato.xyz CNAME .
 united-arab-emirates.privacy-dns.pw CNAME .
-adguard.ajinga.net CNAME .
-cynntex.fun CNAME .
-dns.cybertonic.tech CNAME .
 do-39574-tr.xyz CNAME .
 hfgx.shop CNAME .
 adg.yybyy.wiki CNAME .
@@ -3306,6 +3302,7 @@ reniac.su CNAME .
 twoncorgi.su CNAME .
 ztv.su CNAME .
 ib.systems CNAME .
+dns.cybertonic.tech CNAME .
 dns.moraes.tech CNAME .
 dns.parsly.tech CNAME .
 dns.romain.tech CNAME .
@@ -3615,6 +3612,7 @@ dns.abhimankolte.com CNAME .
 vn.dns.abpvn.com CNAME .
 dns-lb.unpak.ac.id CNAME .
 dns2.afastserver.com CNAME .
+adguard.ajinga.net CNAME .
 rdjdns.ajraspi.xyz CNAME .
 diskstation.alexpollard.net CNAME .
 httpdns.alicdn.com CNAME .
@@ -3944,7 +3942,9 @@ blockdns.com CNAME .
 c-dns.com CNAME .
 chlaebi.info CNAME .
 closetruth.date CNAME .
+cloudflaredns.com CNAME .
 cloudflareresolve.com CNAME .
+cynntex.fun CNAME .
 daverotaquio.net CNAME .
 deep-henchman-excuse.cfd CNAME .
 dehb.ru CNAME .
@@ -4102,7 +4102,6 @@ ns1.1899.com.mx CNAME .
 ns2.1899.com.mx CNAME .
 dns.5ososea.com CNAME .
 jp.68360612.xyz CNAME .
-atris.cyou CNAME .
 mask-api.icloud.com CNAME .
 www.rethinkdns.com CNAME .
 beatquantum.com CNAME .
@@ -4269,6 +4268,5 @@ dns2.pc-assist.ru CNAME .
 fei.youtop.top CNAME .
 dns.plasx.win CNAME .
 nxs.likeoo.xyz CNAME .
-doh.yspv.ru CNAME .
 doh.opzmdns.pp.ua CNAME .
 local.sufly.top CNAME .
