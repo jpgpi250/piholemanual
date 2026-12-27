@@ -1,6 +1,6 @@
 [Adblock Plus]
 ! (o)DoH Adblock Plus file
-! Last updated: 2026-12-25 03:51:30 (UTC)
+! Last updated: 2026-12-26 04:18:44 (UTC)
 !
 ! Report issues at https://github.com/jpgpi250/piholemanual/issues
 !
@@ -86,7 +86,6 @@
 ||abe01.dnscry.pt^
 ||abel.waringer-atg.de^
 ||ablock.fuckit.ovh^
-||abluehope.com^
 ||abn01.dnscry.pt^
 ||abpvn.org^
 ||abrakadabra.pro^
@@ -307,7 +306,6 @@
 ||adguard.laurenlaufman.com^
 ||adguard.lege.despagne.net^
 ||adguard.llf520.dpdns.org^
-||adguard.londonwebnerd.cloud^
 ||adguard.lspcr.space^
 ||adguard.lubchenkoys.ru^
 ||adguard.lucarius.nl^
@@ -847,7 +845,6 @@
 ||d.apemlegit.my.id^
 ||d.gametechnet.com^
 ||d.hansj.cc^
-||d.hxhd.cc^
 ||d.kekew.info^
 ||d.kekew.racing^
 ||d.kisnet.id^
@@ -2430,6 +2427,7 @@
 ||doh.xorlet.ru^
 ||doh.xyz^
 ||doh.yandex.net^
+||doh.yspv.ru^
 ||doh.ywhost.com^
 ||doh.zhongbr.uk^
 ||doh.zknt.org^
