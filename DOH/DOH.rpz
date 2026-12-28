@@ -1,9 +1,9 @@
 $TTL 30
-@ SOA jpgpi250.github.io. hostmaster.jpgpi250.github.io. 2612270309 86400 1800 604800 30
+@ SOA jpgpi250.github.io. hostmaster.jpgpi250.github.io. 2612280308 86400 1800 604800 30
  NS localhost.
 ;
 ; (o)DoH Response Policy Zones (RPZ)
-; Last updated: 2026-12-27 03:09:33 (UTC)
+; Last updated: 2026-12-28 03:08:58 (UTC)
 ;
 ; See https://jpgpi250.github.io/piholemanual/doc/Unbound%20response%20policy%20zones.pdf
 ; Report issues at https://github.com/jpgpi250/piholemanual/issues
@@ -921,8 +921,6 @@ romania.privacy-dns.pw CNAME .
 switzerland.privacy-dns.pw CNAME .
 tujenasnaszato.xyz CNAME .
 united-arab-emirates.privacy-dns.pw CNAME .
-do-39574-tr.xyz CNAME .
-hfgx.shop CNAME .
 adg.yybyy.wiki CNAME .
 ads.hunga1k47.com CNAME .
 ag.brianlee.fun CNAME .
@@ -1360,6 +1358,7 @@ dns.moog.sh CNAME .
 eu.tri-dns.net CNAME .
 dns.michelo.cl CNAME .
 dns.hakim.one CNAME .
+3dcosas.xyz CNAME .
 doh-primary-pool.goodbyegambling.com CNAME .
 adguard.haneulo.com CNAME .
 5g.o0o.re CNAME .
@@ -3844,7 +3843,6 @@ zxcvb.pp.ua CNAME .
 dns.privado.ovh CNAME .
 orpi.privado.ovh CNAME .
 oury.privado.ovh CNAME .
-dns.valbatos.pro.vn CNAME .
 2.dnscrypt-cert.pumplex.com CNAME .
 httpdns.kg.qq.com CNAME .
 dns.weixin.qq.com CNAME .
@@ -3950,6 +3948,7 @@ deep-henchman-excuse.cfd CNAME .
 dehb.ru CNAME .
 digitallink.be CNAME .
 dnspod.com CNAME .
+do-39574-tr.xyz CNAME .
 domain.name CNAME .
 egorovna.su CNAME .
 emmmmm.me CNAME .
@@ -3958,6 +3957,7 @@ farewellkou.click CNAME .
 gl33tch.pro CNAME .
 golegana.de CNAME .
 hanniel.tech CNAME .
+hfgx.shop CNAME .
 hsu.plus CNAME .
 httpdns.pro CNAME .
 incaseineeditoneday.com CNAME .
@@ -4268,5 +4268,8 @@ dns2.pc-assist.ru CNAME .
 fei.youtop.top CNAME .
 dns.plasx.win CNAME .
 nxs.likeoo.xyz CNAME .
+doh.yspv.ru CNAME .
 doh.opzmdns.pp.ua CNAME .
 local.sufly.top CNAME .
+doh.nudns.com CNAME .
+public.deepdns.net CNAME .
