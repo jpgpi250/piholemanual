@@ -1,6 +1,6 @@
 [Adblock Plus]
 ! (o)DoH Adblock Plus file
-! Last updated: 2026-12-30 04:01:35 (UTC)
+! Last updated: 2026-12-31 04:00:04 (UTC)
 !
 ! Report issues at https://github.com/jpgpi250/piholemanual/issues
 !
@@ -1268,7 +1268,6 @@
 ||dns.echpochmak-club.ru^
 ||dns.edc-pws.com^
 ||dns.eddi.net^
-||dns.edgeburnmedia.com^
 ||dns.edgeworkssystems.ca^
 ||dns.edison42.dev^
 ||dns.efficientdocuments.com^
@@ -1401,7 +1400,6 @@
 ||dns.hotta.page^
 ||dns.housedenolf.be^
 ||dns.hr.i81.ru^
-||dns.hshoe.cn^
 ||dns.huanmave.cc^
 ||dns.hub.com.de^
 ||dns.huizegunsing.nl^
@@ -2045,6 +2043,7 @@
 ||dns03.almir1904.eu^
 ||dns1-secure.wifire.it^
 ||dns1.13evl.com^
+||dns1.adblox.net^
 ||dns1.adrianion.eu^
 ||dns1.api110.com^
 ||dns1.blackrandcrf.ru^
@@ -2427,7 +2426,6 @@
 ||doh.xorlet.ru^
 ||doh.xyz^
 ||doh.yandex.net^
-||doh.yspv.ru^
 ||doh.ywhost.com^
 ||doh.zhongbr.uk^
 ||doh.zknt.org^
@@ -3030,7 +3028,6 @@
 ||lena.vd.i81.ru^
 ||lena.vpn.i81.ru^
 ||leochen-dns.ddns.net^
-||lesuo.top^
 ||lewsha.lol^
 ||lfbn-gre-1-319-7.w90-112.abo.wanadoo.fr^
 ||lifeisa.live^
@@ -3166,7 +3163,6 @@
 ||my.8484848.cn^
 ||myadg.ru^
 ||myagh.claptrap.me^
-||myatris.sbs^
 ||mycactus.duckdns.org^
 ||mycloud-dns.duckdns.org^
 ||mydevpn.eu^
