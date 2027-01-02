@@ -1,6 +1,6 @@
 [Adblock Plus]
 ! (o)DoH Adblock Plus file
-! Last updated: 2026-12-31 04:00:04 (UTC)
+! Last updated: 2027-01-01 03:56:23 (UTC)
 !
 ! Report issues at https://github.com/jpgpi250/piholemanual/issues
 !
@@ -2426,6 +2426,7 @@
 ||doh.xorlet.ru^
 ||doh.xyz^
 ||doh.yandex.net^
+||doh.yspv.ru^
 ||doh.ywhost.com^
 ||doh.zhongbr.uk^
 ||doh.zknt.org^
