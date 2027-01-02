@@ -1,9 +1,9 @@
 $TTL 30
-@ SOA jpgpi250.github.io. hostmaster.jpgpi250.github.io. 2701010321 86400 1800 604800 30
+@ SOA jpgpi250.github.io. hostmaster.jpgpi250.github.io. 2701020345 86400 1800 604800 30
  NS localhost.
 ;
 ; (o)DoH Response Policy Zones (RPZ)
-; Last updated: 2027-01-01 03:21:02 (UTC)
+; Last updated: 2027-01-02 03:45:32 (UTC)
 ;
 ; See https://jpgpi250.github.io/piholemanual/doc/Unbound%20response%20policy%20zones.pdf
 ; Report issues at https://github.com/jpgpi250/piholemanual/issues
@@ -2003,6 +2003,7 @@ adguard.bitteeinbyte.de CNAME .
 area51.mywire.org CNAME .
 2.dns.noridev.moe CNAME .
 tungdnsne.duckdns.org CNAME .
+gustamadh.dynv6.net CNAME .
 dns.jundev.org CNAME .
 dns.hujiayucc.cn CNAME .
 dns.strassmair.org CNAME .
@@ -2171,7 +2172,6 @@ dns.ares-taiwan.com CNAME .
 dns.david888.com CNAME .
 agh.printk.info CNAME .
 dnscache.e-utp.net CNAME .
-gustamadh.dynv6.net CNAME .
 nat64.tuxis.nl CNAME .
 adblock-dot.dnswarden.com CNAME .
 adult-filter-dot.dnswarden.com CNAME .
@@ -4268,4 +4268,5 @@ dns.5ososea.com CNAME .
 jp.68360612.xyz CNAME .
 mask-api.icloud.com CNAME .
 www.rethinkdns.com CNAME .
-doh.yspv.ru CNAME .
+dns.reaslity.com CNAME .
+lukscasino-479-tr.xyz CNAME .
